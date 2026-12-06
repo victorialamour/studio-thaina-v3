@@ -1090,3 +1090,6 @@ a{text-underline-offset:.22em}
 
 /* Apresentação da Thainá: frase final em destaque */
 .studio__close{max-width:46ch;margin-top:clamp(18px,2.6vw,26px);font:italic 300 clamp(1.25rem,2vw,1.55rem)/1.4 "Fraunces",Georgia,serif;letter-spacing:-.01em;color:var(--accent)}
+
+/* Retrato redondo da apresentação: foto nova já recortada no rosto */
+.studio__owner img{transform:none;object-position:50% 50%}
