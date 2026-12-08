@@ -1099,3 +1099,6 @@ a{text-underline-offset:.22em}
 .how__text p+p{margin-top:.8em}
 .how__text b{font-weight:600;color:var(--ink)}
 .how__sign{line-height:1.25}
+
+/* enquadra o rosto no recorte do cartão */
+.how__photo video{object-position:78% 52%}
