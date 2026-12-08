@@ -1124,3 +1124,4 @@ a{text-underline-offset:.22em}
 @media (max-width:720px){.cx__list{grid-template-columns:1fr}.cx__tabs{display:flex}.cx__tabs button{flex:1;padding:.7rem .5rem;font-size:.78rem}}
 .studio__pic img[src*="fachada"]{object-position:50% 38%}
 .cx__pt img[src*="aperfeicoamento"]{object-position:50% 30%;transform-origin:50% 40%;transform:scale(1.2) translateX(-8%)}
+.cx__pt img[src*="aperfeicoamento"]{scale:1.2;translate:-7% 0;transform-origin:50% 40%}
