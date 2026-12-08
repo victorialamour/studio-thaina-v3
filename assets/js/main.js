@@ -169,8 +169,8 @@ function initSkewCarousel () {
 /* ---- 8a · Caixa de preço: seletor Iniciante / Aperfeiçoamento ------------- */
 /* Troca só os textos do card; os [ ] são pendências a confirmar com a Thainá. */
 const PLANS = [
-  { name: 'Design de Sobrancelhas', desc: 'Pra quem está começando do zero e quer entrar na profissão com base sólida.', value: '997', terms: 'ou 10x de R$ 99,70 sem juros', spots: 'Turma pequena · data combinada com as alunas', dur: '[DURAÇÃO]' },
-  { name: 'Aperfeiçoamento em Design', desc: 'Pra quem já atende e quer elevar o nível dos resultados.', value: '597', terms: 'ou 10x de R$ 59,70 sem juros', spots: 'Turma pequena · data combinada com as alunas', dur: '[DURAÇÃO]' },
+  { name: 'Design de Sobrancelhas', desc: 'Pra quem está começando do zero e quer entrar na profissão com base sólida.', value: '1.097', terms: 'ou 10x de R$ 109,70 sem juros', spots: 'Curso VIP · data combinada com as alunas', dur: '[DURAÇÃO]' },
+  { name: 'Aperfeiçoamento em Design', desc: 'Pra quem já atende e quer elevar o nível dos resultados.', value: '697', terms: 'ou 10x de R$ 69,70 sem juros', spots: 'Curso VIP · data combinada com as alunas', dur: '[DURAÇÃO]' },
 ];
 function initPrice () {
   const card = document.querySelector('.price__card'); if (!card) return;
