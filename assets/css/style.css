@@ -1102,3 +1102,24 @@ a{text-underline-offset:.22em}
 
 /* enquadra o rosto no recorte do cartão */
 .how__photo video{object-position:78% 52%}
+
+/* Cursos: Designer de Sobrancelhas e Aperfeiçoamento, com seletor */
+.cx__tabs{display:inline-flex;gap:4px;padding:4px;margin-bottom:1.6rem;border:1px solid var(--cx-line);border-radius:999px;background:#fff}
+.cx__tabs button{padding:.6rem 1.1rem;border:0;border-radius:999px;background:transparent;font:600 .84rem/1 "Hanken Grotesk",sans-serif;color:var(--cx-mut);cursor:pointer;transition:background .3s,color .3s}
+.cx__tabs button[aria-selected="true"]{background:var(--cx-ink);color:#fff}
+.cx__pane[hidden]{display:none}
+.cx__chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:1.4rem}
+.cx__chips span{padding:.45rem .85rem;border:1px solid var(--cx-line);border-radius:999px;font-size:.8rem;color:var(--cx-ink);background:#fff}
+.cx__txt .cx__sub+.cx__sub{margin-top:.8rem}
+.cx__lead{margin-top:.9rem;max-width:62ch;font-size:1rem;line-height:1.65}
+.cx__list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem clamp(20px,4vw,48px);margin:1.4rem 0 0;padding:0;list-style:none}
+.cx__list li{position:relative;padding:.7rem 0 .7rem 1.5rem;border-bottom:1px solid var(--cx-line);font-size:.96rem;line-height:1.45;color:var(--cx-ink)}
+.cx__list li::before{content:"";position:absolute;left:0;top:1.1rem;width:8px;height:8px;background:var(--cx-rose);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.cx__h3--gap{margin-top:clamp(40px,5vw,64px)}
+.cx__end{margin-top:clamp(40px,5vw,64px);padding:clamp(24px,4vw,44px);border-radius:6px;background:#F6EFEC}
+.cx__end p{margin-top:.8rem;max-width:62ch;line-height:1.65}
+.cx__end .cx__em{font:400 clamp(1.2rem,1.8vw,1.5rem)/1.3 "Gloock",serif;color:var(--cx-ink)}
+.cx__end .cx__where{font-size:.86rem;color:var(--cx-mut)}
+.cx__end .cx__acts{margin-top:1.4rem}
+@media (max-width:720px){.cx__list{grid-template-columns:1fr}.cx__tabs{display:flex}.cx__tabs button{flex:1;padding:.7rem .5rem;font-size:.78rem}}
+.studio__pic img[src*="fachada"]{object-position:50% 38%}

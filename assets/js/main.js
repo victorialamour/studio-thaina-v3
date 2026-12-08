@@ -550,3 +550,15 @@ function initHours () {
 }
 initHours();
 })();
+
+/* ---- Cursos: alterna Designer / Aperfeiçoamento (e acompanha a caixa de preço) ---- */
+(function initCourses () {
+  const tabs = [...document.querySelectorAll('.cx__tabs [data-course]')]; if (!tabs.length) return;
+  const panes = [...document.querySelectorAll('.cx__pane')];
+  tabs.forEach(tab => tab.addEventListener('click', () => {
+    const n = tab.dataset.course;
+    tabs.forEach(t => t.setAttribute('aria-selected', String(t === tab)));
+    panes.forEach(p => { p.hidden = p.dataset.course !== n; });
+    const pt = document.querySelector('.price__tabs [data-plan="' + n + '"]'); if (pt) pt.click();
+  }));
+})();
