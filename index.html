@@ -489,19 +489,32 @@
   <div class="sim__in">
     <div class="sim__txt" data-reveal>
       <h2 class="h2" id="simH">Veja o seu rosto <em>mapeado</em>, agora.</h2>
-      <p>Envie uma selfie de frente, com boa luz e o cabelo fora do rosto. O mapa aparece no seu celular: a foto não é enviada nem guardada.</p>
-      <div class="sim__btns">
-        <label class="pill pill--dark pill--lg sim__pick">Enviar minha selfie<input id="simFile" type="file" accept="image/*" capture="user"></label>
-        <button type="button" class="sim__alt" id="simSample">ou ver com uma foto de exemplo</button>
-      </div>
+      <p>Envie uma selfie de frente, com boa luz e o cabelo fora do rosto. A leitura acontece no seu celular: a foto não é enviada nem guardada.</p>
+      <ol class="sim__steps" id="simSteps">
+        <li><b>Encontra o rosto</b><span>478 pontos de referência, da testa ao queixo.</span></li>
+        <li><b>Divide em terços</b><span>Testa, centro e queixo, e quanto cada um ocupa.</span></li>
+        <li><b>Mede as proporções</b><span>Distância entre os olhos e largura sobre altura.</span></li>
+        <li><b>Marca referências da sobrancelha</b><span>Início, arco e fim, a partir do nariz e do olhar.</span></li>
+      </ol>
+      <div class="sim__btns"><label class="pill pill--dark pill--lg sim__pick">Enviar minha selfie<input id="simFile" type="file" accept="image/*" capture="user"></label></div>
       <p class="sim__status" id="simStatus" role="status" aria-live="polite"></p>
     </div>
-    <div class="sim__stage" id="simStage" hidden>
+    <div class="sim__stage" id="simStage" data-has="">
       <canvas id="simCanvas" aria-label="Foto com as linhas do mapa do rosto"></canvas>
+      <div class="sim__idle" aria-hidden="true">
+        <svg viewBox="0 0 300 375" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path d="M20 58V20h38M242 20h38v38M280 317v38h-38M58 355H20v-38" stroke-width="1.6"/>
+          <ellipse cx="150" cy="188" rx="84" ry="112" stroke-dasharray="5 6"/>
+          <path d="M150 62v252M66 132h168M66 188h168M66 244h168" stroke-dasharray="3 7" opacity=".6"/>
+          <circle cx="150" cy="188" r="3" fill="currentColor" stroke="none"/>
+        </svg>
+        <p>Sua foto aparece aqui</p>
+      </div>
+      <div class="sim__scan" aria-hidden="true"></div>
       <button type="button" class="sim__save" id="simSave" hidden>Salvar imagem</button>
     </div>
     <div class="sim__result" id="simResult" hidden>
-      <h3>O que o mapa mostra</h3>
+      <h3>O que o mapa mediu</h3>
       <ul id="simReads"></ul>
       <p class="sim__note">São só medidas e pontos de referência tirados da foto. Não são uma indicação de procedimento nem o desenho final. Quem define o desenho e o procedimento é a Thainá, na avaliação presencial, com você.</p>
       <a class="pill pill--dark pill--lg" id="simCta" href="https://wa.me/5581992901559" target="_blank" rel="noopener">Quero a avaliação de verdade</a>

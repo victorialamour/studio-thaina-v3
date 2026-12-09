@@ -1155,3 +1155,38 @@ a{text-underline-offset:.22em}
 .sim__note{font-size:.85rem;color:var(--muted);max-width:46ch}
 @media (max-width:820px){.sim__in{grid-template-columns:1fr}.sim__txt,.sim__stage,.sim__result{grid-column:1;grid-row:auto}}
 .sim__stage{display:grid;place-items:center}.sim__stage canvas{width:auto;max-width:100%}
+
+/* Mapa do rosto: painel técnico */
+.sim__steps{list-style:none;padding:0;margin:.4rem 0 0;display:grid;gap:0;width:100%;max-width:46ch}
+.sim__steps li{position:relative;padding:.85rem 0 .85rem 2.1rem;border-top:1px solid var(--line)}
+.sim__steps li:last-child{border-bottom:1px solid var(--line)}
+.sim__steps b{display:block;color:var(--ink);font-weight:600;font-size:.95rem}
+.sim__steps span{font-size:.88rem;color:var(--muted)}
+.sim__steps li::before{content:"";position:absolute;left:2px;top:1.15rem;width:12px;height:12px;border-radius:50%;border:1.5px solid var(--rose-deep);background:transparent;transition:background .4s,box-shadow .4s}
+.sim__steps li[data-s="run"]::before{animation:simpulse 1s ease-in-out infinite}
+.sim__steps li[data-s="ok"]::before{background:var(--rose-deep);box-shadow:0 0 0 4px rgba(154,84,87,.16)}
+@keyframes simpulse{50%{box-shadow:0 0 0 6px rgba(154,84,87,.22)}}
+.sim__stage{background:#23271F;color:#E9B9B6;aspect-ratio:4/5}
+.sim__stage[data-has="1"]{aspect-ratio:auto}
+.sim__stage canvas{display:none}
+.sim__stage[data-has="1"] canvas{display:block}
+.sim__idle{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:.6rem;padding:8%}
+.sim__idle svg{width:min(70%,300px);height:auto}
+.sim__idle p{font-size:.85rem;color:rgba(247,238,230,.7)}
+.sim__stage[data-has="1"] .sim__idle{display:none}
+.sim__scan{display:none;position:absolute;left:0;right:0;top:0;height:3px;background:#E9B9B6;box-shadow:0 0 28px 8px rgba(233,185,182,.45);animation:simscan 1.7s ease-in-out infinite alternate}
+.sim__stage.is-run .sim__scan{display:block}
+@keyframes simscan{from{top:0}to{top:calc(100% - 3px)}}
+.sim__stage canvas{transition:opacity .6s}
+.sim__stage.is-run canvas{opacity:.82}
+.sim__result li{display:grid;gap:.45rem;padding:1rem 0}
+.sim__result li span{font-size:.9rem;color:var(--muted)}
+.bar3{display:flex;gap:3px;height:34px}
+.bar3 i{display:grid;place-items:center;border-radius:3px;min-width:34px}
+.bar3 i:nth-child(1){background:#C9696E}.bar3 i:nth-child(2){background:#9A5457}.bar3 i:nth-child(3){background:#6E3B3E}
+.bar3 em{font:600 .78rem var(--f-sans);font-style:normal;color:#FFFAF4}
+.scale{position:relative;height:22px}
+.scale::before{content:"";position:absolute;left:0;right:0;top:10px;height:1px;background:var(--ink);opacity:.5}
+.scale::after{content:"";position:absolute;left:0;right:0;top:5px;height:11px;background:repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 10%);opacity:.35}
+.scale i{position:absolute;top:3px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:#C9696E;border:2px solid #FFFAF4;box-shadow:0 1px 4px rgba(35,39,31,.4)}
+@media (prefers-reduced-motion:reduce){.sim__scan{animation:none;top:50%}.sim__steps li[data-s="run"]::before{animation:none}}
