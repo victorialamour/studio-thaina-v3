@@ -1198,3 +1198,32 @@ a{text-underline-offset:.22em}
 .sim__send .pill[disabled]{opacity:.45;cursor:not-allowed}
 .sim__fact{display:block;margin-top:.1rem;font-size:.84rem;color:var(--rose-deep)}
 .sim__fact::before{content:"Você sabia? ";font-weight:600}
+
+/* v4 · hierarquia, respiro e assinatura (textos da Thainá intactos) */
+:root{--sec:clamp(5.5rem,11vw,10rem);--t-title:clamp(2.5rem,6vw,4.75rem);--t-lead:clamp(1.15rem,1.6vw,1.4rem)}
+body{font-size:1.0625rem;line-height:1.7}
+.h2,.studio__title,.cx__h{font-size:var(--t-title);line-height:1.04;letter-spacing:-.03em;font-weight:300;text-wrap:balance}
+.h2 em,.cx__h em{font-style:italic}
+.studio__lead{font-size:var(--t-lead);line-height:1.5;max-width:34ch;color:var(--ink)}
+.studio__text,.studio__lead+p{font-size:1.0625rem;line-height:1.75;max-width:56ch}
+.eyebrow,.tag,.band__label,.cmp__tag,.cmp__hint,figcaption,small,.check__msg,.wa__day,.wa__time,.sim__consent,.sim__ok,.sim__fact,.sim__steps span,.sim__result li span{font-size:max(.875rem,1em)}
+.band__label,.cmp__tag{letter-spacing:.14em}
+section{scroll-margin-top:4rem}
+.studio,.services,.quiz,.how,.results,.faq,.cx,.courses,.sim,.visit{padding-block:var(--sec)}
+.mrule{display:flex;align-items:center;gap:1.2rem;width:min(92%,1100px);margin:0 auto;color:var(--rose,#9A5457);opacity:.9}
+.mrule::before,.mrule::after{content:"";flex:1;height:7px;background:
+ linear-gradient(currentColor,currentColor) 0 50%/100% 1px no-repeat,
+ repeating-linear-gradient(90deg,currentColor 0 1px,transparent 1px 24px) 0 0/100% 7px no-repeat;opacity:.45;transform-origin:left;scale:0 1;transition:scale 1.2s cubic-bezier(.2,.7,.2,1)}
+.mrule::after{transform-origin:right}
+.mrule svg{width:22px;height:22px;flex:none;rotate:-45deg;opacity:0;transition:opacity .8s .5s,rotate 1.2s .5s cubic-bezier(.2,.7,.2,1)}
+.mrule.in::before,.mrule.in::after{scale:1 1}
+.mrule.in svg{opacity:1;rotate:0deg}
+@media (prefers-reduced-motion:reduce){.mrule::before,.mrule::after{scale:1 1;transition:none}.mrule svg{opacity:1;rotate:0deg;transition:none}}
+
+/* conteúdo do curso recolhido: nada some, só abre sob demanda */
+.cx__more{display:flex;justify-content:center;margin:clamp(1.5rem,3vw,2.5rem) 0 0}
+.cx__more button{font:600 1rem var(--f-sans,"Plus Jakarta Sans",sans-serif);color:var(--cx-ink,#23271F);background:transparent;border:1px solid var(--cx-rose,#9A5457);border-radius:999px;padding:.9rem 1.8rem;cursor:pointer;display:inline-flex;gap:.7rem;align-items:center;transition:background .25s,color .25s}
+.cx__more button:hover{background:var(--cx-rose,#9A5457);color:#fff}
+.cx__more button i{font-style:normal;transition:rotate .3s}
+.cx__more button[aria-expanded="true"] i{rotate:180deg}
+.cx__prog[data-collapsed="1"]{display:none}
