@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>15 jeitos de apresentar o mapeamento do rosto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#23271F;--body:#4F5548;--olive:#626958;--olive-d:#4E5446;--olive-dd:#383D32;--rose:#9A5457;--rose-l:#E9B9B6;--rose-t:#F4E3DF;--sand:#EDDAC9;--paper:#F7EEE6;--line:#DCC6B5;--cream:#FFFAF4;--e:cubic-bezier(.16,1,.3,1);--serif:"Fraunces",Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 1rem/1.6 var(--sans);color:var(--body);background:#E9DDD1;-webkit-font-smoothing:antialiased}
+::selection{background:var(--rose);color:#fff}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.top{position:sticky;top:0;z-index:20;display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:10px clamp(12px,3vw,32px);background:rgba(233,221,209,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top b{font:600 .8rem var(--sans);color:var(--ink);margin-right:8px}
+.top a{display:grid;place-items:center;min-width:30px;height:30px;padding:0 8px;border:1px solid var(--olive);border-radius:99px;font:600 .75rem var(--sans);text-decoration:none;color:var(--olive-d)}
+.top a:hover{background:var(--olive-d);color:#fff}
+.lab{display:flex;justify-content:space-between;gap:12px;padding:34px clamp(16px,4vw,48px) 10px;font:600 .8rem var(--sans);color:var(--olive-d)}
+.lab span:last-child{font-weight:400;color:var(--body);text-align:right;max-width:60ch}
+.opt{position:relative;margin:0 clamp(8px,2vw,24px);border-radius:8px;overflow:hidden;padding:clamp(28px,5vw,72px);isolation:isolate}
+.h{font:300 clamp(2rem,4.4vw,3.6rem)/1.05 var(--serif);letter-spacing:-.02em;text-wrap:balance;color:var(--ink)}
+.h em{font-style:italic;color:var(--rose)}
+.on-d .h,.on-d{color:#F7EEE6}.on-d .h em{color:var(--rose-l)}
+p.l{max-width:56ch}
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.5rem;border-radius:99px;background:var(--ink);color:#fff;font:600 .9rem var(--sans);text-decoration:none;transition:background .3s,transform .5s var(--e)}
+.btn:hover{background:var(--rose);transform:translateY(-2px)}
+.on-d .btn{background:var(--paper);color:var(--ink)}.on-d .btn:hover{background:var(--rose-l)}
+.btn svg{width:15px;height:15px}
+.vid{display:block;width:100%;height:100%;object-fit:contain}
+/* vídeo branco -> linhas claras sobre fundo escuro */
+.vid.inv{filter:invert(1) hue-rotate(180deg);mix-blend-mode:screen}
+.vid.mul{mix-blend-mode:multiply}
+.g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
+@media(max-width:760px){.g2{grid-template-columns:1fr}.lab{flex-direction:column}.lab span:last-child{text-align:left}}
+.stack>*+*{margin-top:1.1rem}
+small.n{font:500 .78rem var(--sans);color:inherit;opacity:.75}
+/* 1 ficha */
+.o1{background:var(--olive)}
+.o1 .vw{aspect-ratio:468/536;max-width:380px;justify-self:center;width:100%}
+.o1 dl{display:grid;gap:0;margin-top:1.4rem;border-top:1px solid rgba(247,238,230,.3)}
+.o1 dt{font:400 1.35rem var(--serif);color:#fff;padding-top:1rem}
+.o1 dd{padding:.15rem 0 1rem;border-bottom:1px solid rgba(247,238,230,.3);color:rgba(247,238,230,.85)}
+/* 2 três pontos */
+.o2{background:var(--paper)}
+.o2 .ph{position:relative;border-radius:6px;overflow:hidden}
+.o2 .ph img{display:block;width:100%}
+.o2 svg{position:absolute;inset:0;width:100%;height:100%}
+.o2 .pt{transition:opacity .4s;opacity:.28}
+.o2 .ph[data-on="0"] .pt0,.o2 .ph[data-on="1"] .pt1,.o2 .ph[data-on="2"] .pt2{opacity:1}
+.o2 ul{list-style:none;padding:0;margin-top:1.4rem}
+.o2 li button{all:unset;display:block;width:100%;cursor:pointer;padding:1rem 0;border-top:1px solid var(--line)}
+.o2 li:last-child button{border-bottom:1px solid var(--line)}
+.o2 li b{display:block;font:400 1.4rem var(--serif);color:var(--ink)}
+.o2 li button:hover b,.o2 li button:focus-visible b{color:var(--rose)}
+/* 3 terços */
+.o3{background:var(--sand)}
+.o3 .fig{position:relative;max-width:360px;justify-self:center;aspect-ratio:468/536;width:100%;background:#fff;border-radius:6px;overflow:hidden}
+.o3 .band{position:absolute;left:0;right:0;border-top:1px dashed var(--rose);transition:background .4s}
+.o3 .band span{position:absolute;right:8px;top:6px;font:600 .72rem var(--sans);color:var(--rose)}
+.o3 .band.on{background:rgba(154,84,87,.14)}
+.o3 .rows button{all:unset;display:block;width:100%;cursor:pointer;padding:1rem 0;border-top:1px solid var(--line)}
+.o3 .rows button b{font:400 1.35rem var(--serif);color:var(--ink);display:block}
+.o3 .rows button.on b{color:var(--rose)}
+/* 4 régua */
+.o4{background:var(--paper);padding-bottom:clamp(40px,6vw,80px)}
+.o4 .ruler{position:relative;height:46px;margin:2rem 0 0;background:repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 12px) bottom/100% 14px no-repeat,repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 60px) bottom/100% 28px no-repeat;border-bottom:1px solid var(--ink)}
+.o4 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.o4 .steps div{padding:1.1rem 1rem 0 0;border-left:1px solid var(--ink);padding-left:1rem}
+.o4 .steps b{display:block;font:400 clamp(1.5rem,2.4vw,2rem) var(--serif);color:var(--ink)}
+@media(max-width:760px){.o4 .steps{grid-template-columns:1fr 1fr;row-gap:1rem}}
+/* 5 lupa */
+.o5{background:var(--olive-d)}
+.o5 .lens{position:relative;border-radius:6px;overflow:hidden;cursor:crosshair;touch-action:none;--x:50%;--y:50%}
+.o5 .lens img{display:block;width:100%}
+.o5 .lens .base{filter:grayscale(1) brightness(.55) contrast(1.05)}
+.o5 .lens .over{position:absolute;inset:0;clip-path:circle(0 at var(--x) var(--y));transition:clip-path .5s var(--e)}
+.o5 .lens.act .over{clip-path:circle(92px at var(--x) var(--y))}
+.o5 .lens svg{position:absolute;inset:0;width:100%;height:100%}
+.o5 .lens .over img{filter:none}
+.o5 .tip{margin-top:.8rem;font-size:.82rem;color:rgba(247,238,230,.7)}
+/* 6 carta */
+.o6{background:var(--olive-dd);min-height:620px;display:flex;flex-direction:column;justify-content:space-between}
+.o6 .bg{position:absolute;inset:0;z-index:-1;opacity:.5;display:flex;justify-content:flex-end}
+.o6 .bg .vid{width:auto;height:115%;margin:-5% -2% 0 0}
+.o6 .big{font:300 clamp(3rem,9vw,8rem)/.92 var(--serif);letter-spacing:-.03em;color:#F7EEE6;max-width:9ch}
+.o6 .big em{color:var(--rose-l)}
+.o6 .foot{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-top:3rem}
+/* 7 receituário */
+.o7{background:var(--sand)}
+.o7 .pad{max-width:900px;margin:0 auto;background:var(--cream);padding:clamp(24px,4vw,56px);border-radius:4px;box-shadow:0 2px 0 var(--line),0 24px 48px -28px rgba(56,61,50,.45);position:relative}
+.o7 .cols{display:grid;grid-template-columns:1fr 1px 1fr;gap:clamp(18px,3vw,40px);margin-top:1.6rem}
+.o7 .cols i{background:var(--line)}
+.o7 h3{font:italic 400 1.2rem var(--serif);color:var(--rose);margin-bottom:.8rem}
+.o7 ul{list-style:none;padding:0}
+.o7 li{padding:.55rem 0;border-bottom:1px dotted var(--line)}
+.o7 .seal{position:absolute;right:clamp(18px,3vw,40px);top:clamp(18px,3vw,40px);width:30px;fill:var(--rose)}
+@media(max-width:640px){.o7 .cols{grid-template-columns:1fr}.o7 .cols i{display:none}}
+/* 8 dicionário */
+.o8{background:var(--paper)}
+.o8 .w{font:300 clamp(3rem,8vw,6.4rem)/1 var(--serif);letter-spacing:-.03em;color:var(--ink)}
+.o8 .ph{font:italic 400 1.1rem var(--serif);color:var(--rose);margin:.4rem 0 1.4rem}
+.o8 ol{padding-left:1.2rem;display:grid;gap:.8rem;max-width:60ch}
+.o8 .rel{display:flex;gap:12px 36px;flex-wrap:wrap;margin-top:2rem;padding-top:1.2rem;border-top:1px solid var(--line)}
+.o8 .rel div{max-width:26ch}.o8 .rel b{font:italic 400 1.15rem var(--serif);color:var(--ink);display:block}
+/* 9 acordeão */
+.o9{background:var(--rose-t)}
+.o9 details{border-top:1px solid var(--rose)}
+.o9 details:last-of-type{border-bottom:1px solid var(--rose)}
+.o9 summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:1.1rem 0;font:300 clamp(1.4rem,2.6vw,2.1rem) var(--serif);color:var(--ink)}
+.o9 summary::-webkit-details-marker{display:none}
+.o9 summary::after{content:"";width:12px;height:12px;border-right:1.5px solid var(--rose);border-bottom:1.5px solid var(--rose);transform:rotate(45deg);transition:transform .4s var(--e)}
+.o9 details[open] summary::after{transform:rotate(-135deg)}
+.o9 details p{padding:0 0 1.2rem;max-width:52ch}
+.o9 .vw{aspect-ratio:468/536;max-width:360px;justify-self:center;width:100%;position:sticky;top:80px}
+/* 10 guias */
+.o10{background:var(--paper)}
+.o10 .guides{display:grid;grid-template-columns:repeat(3,1fr);margin-top:2.4rem;position:relative}
+.o10 .guides>div{position:relative;padding:3rem clamp(12px,2vw,28px) 0}
+.o10 .guides>div::before{content:"";position:absolute;left:0;top:-2.4rem;bottom:-72px;width:1px;background:var(--rose)}
+.o10 .guides>div::after{content:"";position:absolute;left:-4px;top:2.6rem;width:9px;height:9px;border-radius:50%;background:var(--rose)}
+.o10 .guides b{display:block;font:400 clamp(1.4rem,2.2vw,1.8rem) var(--serif);color:var(--ink);margin-bottom:.4rem}
+.o10 .cta{margin-top:6rem}
+.o10 .hd{display:grid;grid-template-columns:1fr minmax(0,300px);gap:32px;align-items:end}
+.o10 .hd .vw{aspect-ratio:468/536}
+@media(max-width:760px){.o10 .guides{grid-template-columns:1fr}.o10 .guides>div{padding:1.6rem 0 1.6rem 18px}.o10 .guides>div::after{top:1.9rem;left:-4px}.o10 .guides>div::before{top:0;bottom:0}.o10 .hd{grid-template-columns:1fr}.o10 .cta{margin-top:2rem}}
+/* 11 arco */
+.o11{background:var(--rose-t)}
+.o11 .arch{aspect-ratio:3/4;max-width:360px;justify-self:center;width:100%;border-radius:999px 999px 6px 6px;background:var(--cream);overflow:hidden;padding:12% 8% 4%;border:1px solid var(--rose)}
+.o11 .arch .vid{height:100%}
+/* 12 gestos */
+.o12{background:var(--olive-d)}
+.o12 .row{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center;padding:clamp(14px,2vw,26px) 0;border-top:1px solid rgba(247,238,230,.28);transition:padding .6s var(--e)}
+.o12 .row:last-of-type{border-bottom:1px solid rgba(247,238,230,.28)}
+.o12 .row b{font:300 clamp(2.6rem,8vw,6.2rem)/1 var(--serif);letter-spacing:-.03em;color:rgba(247,238,230,.5);transition:color .4s,font-style .4s}
+.o12 .row:hover{padding-left:clamp(10px,2vw,28px)}
+.o12 .row:hover b{color:#fff;font-style:italic}
+.o12 .row p{color:rgba(247,238,230,.85)}
+@media(max-width:760px){.o12 .row{grid-template-columns:1fr;gap:6px}}
+/* 13 se você sente */
+.o13{background:var(--paper)}
+.o13 table{width:100%;border-collapse:collapse;margin-top:2rem}
+.o13 th{font:600 .78rem var(--sans);text-align:left;color:var(--olive);padding:0 0 .8rem}
+.o13 td{padding:1.1rem 1.4rem 1.1rem 0;vertical-align:top;border-top:1px solid var(--line)}
+.o13 td:first-child{font:italic 300 clamp(1.2rem,2vw,1.6rem)/1.25 var(--serif);color:var(--ink);width:44%}
+@media(max-width:640px){.o13 td{display:block;width:100%!important;padding:.4rem 0}.o13 tr{display:block;border-top:1px solid var(--line);padding:.8rem 0}.o13 td{border:0}.o13 th{display:none}}
+/* 14 medidor */
+.o14{background:var(--sand)}
+.o14 .fig{position:relative;max-width:360px;justify-self:center;width:100%;aspect-ratio:468/536;background:#fff;border-radius:6px;overflow:hidden}
+.o14 .fig .ln{position:absolute;left:0;right:0;height:2px;background:var(--rose);top:var(--p,33%);box-shadow:0 0 0 1px rgba(255,255,255,.7)}
+.o14 .fig .ln::after{content:"";position:absolute;right:10px;top:-5px;width:12px;height:12px;border-radius:50%;background:var(--rose)}
+.o14 input[type=range]{width:100%;margin:1.4rem 0 .6rem;accent-color:var(--rose)}
+.o14 .out{min-height:8.5rem}
+.o14 .out b{font:400 1.8rem var(--serif);color:var(--ink);display:block;margin-bottom:.3rem}
+/* 15 ficha */
+.o15{background:var(--olive)}
+.o15 .card{background:var(--cream);color:var(--ink);padding:clamp(22px,3vw,38px);border-radius:4px;max-width:420px;justify-self:center;width:100%;box-shadow:0 30px 50px -30px rgba(0,0,0,.55);transform:rotate(1.2deg)}
+.o15 .card h3{font:italic 400 1.3rem var(--serif);color:var(--rose);margin-bottom:1rem}
+.o15 .f{display:flex;align-items:baseline;gap:10px;padding:.55rem 0;font-size:.92rem}
+.o15 .f span{flex:none;color:var(--body)}
+.o15 .f i{flex:1;border-bottom:1px dotted var(--olive);transform:translateY(-3px)}
+.o15 .f em{font:italic 300 1.05rem var(--serif);color:var(--rose)}
+.o15 .card small{display:block;margin-top:1rem;color:var(--body);font-size:.75rem}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Opções"><b>Mapeamento do rosto · 15 opções</b>
+<a href="#o1">1</a><a href="#o2">2</a><a href="#o3">3</a><a href="#o4">4</a><a href="#o5">5</a><a href="#o6">6</a><a href="#o7">7</a><a href="#o8">8</a><a href="#o9">9</a><a href="#o10">10</a><a href="#o11">11</a><a href="#o12">12</a><a href="#o13">13</a><a href="#o14">14</a><a href="#o15">15</a></nav>
+
+<!-- 1 -->
+<div class="lab" id="o1"><span>1 · Ficha de leitura</span><span>Linhas do mapa em luz sobre o verde-oliva. Quatro "leituras" em lista de verbete.</span></div>
+<section class="opt o1 on-d"><div class="g2">
+<div class="stack"><h2 class="h">Vamos fazer o mapeamento do seu <em>rosto?</em></h2>
+<p class="l">Antes de qualquer traço, eu leio o seu rosto. Quatro olhares que decidem o desenho:</p>
+<dl><dt>Proporção</dt><dd>Como os terços do rosto conversam entre si.</dd><dt>Simetria</dt><dd>O que é natural em você e o que podemos equilibrar.</dd><dt>Expressão</dt><dd>Como você olha, sorri e franze.</dd><dt>Identidade</dt><dd>O que torna o seu olhar o seu.</dd></dl>
+<a class="btn" href="#">Agendar minha avaliação</a></div>
+<div class="vw"><video class="vid inv" src="../assets/video/mapeamento-rosto.mp4" autoplay muted loop playsinline></video></div></div></section>
+
+<!-- 2 -->
+<div class="lab" id="o2"><span>2 · Três pontos</span><span>A sobrancelha explicada em início, arco e fim, sobre foto real. Passe o mouse ou toque em cada ponto.</span></div>
+<section class="opt o2"><div class="g2">
+<div class="ph" data-on="0" id="ph2"><img src="../assets/img/resultados/split/antes-depois-1-depois.webp" alt="Olhos e sobrancelhas após o design">
+<svg viewBox="0 0 100 49" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.3" vector-effect="non-scaling-stroke"><g class="pt pt0"><circle cx="48" cy="25" r="1.4" fill="#fff"/><path d="M48 25V42" vector-effect="non-scaling-stroke" stroke-dasharray="3 3"/></g><g class="pt pt1"><circle cx="31" cy="16" r="1.4" fill="#fff"/><path d="M31 16V44" vector-effect="non-scaling-stroke" stroke-dasharray="3 3"/></g><g class="pt pt2"><circle cx="18" cy="23" r="1.4" fill="#fff"/><path d="M18 23L44 36" vector-effect="non-scaling-stroke" stroke-dasharray="3 3"/></g></g></svg></div>
+<div><h2 class="h">Vamos fazer o mapeamento do seu <em>rosto?</em></h2>
+<p class="l" style="margin-top:1rem">Toda sobrancelha se decide em três pontos. Cada um nasce de uma referência do seu rosto, não de um molde.</p>
+<ul><li><button type="button" data-p="0"><b>Onde começa</b>Acompanha a lateral do nariz, para o olhar ficar aberto e descansado.</button></li><li><button type="button" data-p="1"><b>Onde levanta</b>O ponto mais alto respeita a linha do seu olhar e a sua expressão.</button></li><li><button type="button" data-p="2"><b>Onde termina</b>Fecha na diagonal entre o nariz e o canto externo do olho.</button></li></ul>
+<p style="margin-top:1.4rem"><a class="btn" href="#">Agendar minha avaliação</a></p></div></div></section>
+
+<!-- 3 -->
+<div class="lab" id="o3"><span>3 · Terços do rosto</span><span>O rosto dividido em três faixas, com leitura de cada uma. Interativo.</span></div>
+<section class="opt o3"><div class="g2">
+<div class="fig" id="fig3"><video class="vid mul" src="../assets/video/mapeamento-rosto.mp4" autoplay muted loop playsinline></video>
+<div class="band" style="top:0;height:33.3%"><span>superior</span></div><div class="band on" style="top:33.3%;height:33.4%"><span>médio</span></div><div class="band" style="top:66.7%;height:33.3%"><span>inferior</span></div></div>
+<div><h2 class="h">Vamos fazer o mapeamento do seu <em>rosto?</em></h2>
+<p class="l" style="margin-top:1rem">Eu começo dividindo o rosto em três terços e vendo como eles se equilibram. É daí que nasce uma sobrancelha que combina.</p>
+<div class="rows" style="margin-top:1.4rem"><button data-b="0"><b>Terço superior</b>Testa e linha do cabelo. Dá o espaço onde a sobrancelha vai respirar.</button><button class="on" data-b="1"><b>Terço médio</b>Do olhar à ponta do nariz. É aqui que o desenho se resolve.</button><button data-b="2"><b>Terço inferior</b>Boca e queixo. Equilibra o conjunto e a sensação de harmonia.</button></div>
+<p style="margin-top:1.4rem"><a class="btn" href="#">Agendar minha avaliação</a></p></div></div></section>
+
+<!-- 4 -->
+<div class="lab" id="o4"><span>4 · Régua</span><span>Uma régua de medição atravessando a seção, com o processo em quatro marcas.</span></div>
+<section class="opt o4"><h2 class="h" style="max-width:16ch">Vamos fazer o mapeamento do seu <em>rosto?</em></h2>
+<p class="l" style="margin-top:1rem">Meço antes de desenhar. Cada marca abaixo é uma etapa da avaliação.</p>
+<div class="ruler" aria-hidden="true"></div>
+<div class="steps"><div><b>Observar</b>Seu rosto parado e em movimento.</div><div><b>Medir</b>Proporções, simetrias, pontos de referência.</div><div><b>Desenhar</b>O traço que parte dos seus traços.</div><div><b>Conferir</b>Você vê e aprova antes de começar.</div></div>
+<p style="margin-top:2rem"><a class="btn" href="#">Agendar minha avaliação</a></p></section>
+
+<!-- 5 -->
+<div class="lab" id="o5"><span>5 · Lupa</span><span>A foto fica apagada; uma lente que segue o dedo revela o mapa. No celular, arraste.</span></div>
+<section class="opt o5 on-d"><div class="g2">
+<div class="stack"><h2 class="h">Vamos fazer o mapeamento do seu <em>rosto?</em></h2>
+<p class="l">Eu olho de perto o que pouca gente vê: a distância entre os olhos, a altura natural do arco, o caimento da cauda. É isso que guia o desenho.</p>
+<a class="btn" href="#">Agendar minha avaliação</a></div>
+<div><div class="lens" id="lens5"><img class="base" src="../assets/img/resultados/split/antes-depois-1-depois.webp" alt="Olhos e sobrancelhas">
+<div class="over"><img src="../assets/img/resultados/split/antes-depois-1-depois.webp" alt=""><svg viewBox="0 0 100 49" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="1.4" vector-effect="non-scaling-stroke"><path d="M0 34H100M54 0V49M35 0V49M73 0V49" stroke-dasharray="4 3"/><path d="M48 25L31 16L18 23M64 25L78 17L89 24" stroke="#F2C9C7" stroke-width="2"/><circle cx="35" cy="34" r="2.2"/><circle cx="73" cy="34" r="2.2"/></g></svg></div></div>
+<p class="tip">Passe o mouse sobre a foto</p></div></div></section>
+
+<!-- 6 -->
+<div class="lab" id="o6"><span>6 · Carta aberta</span><span>Tipografia gigante, mapa ao fundo em movimento. Mais emocional, menos explicativo.</span></div>
+<section class="opt o6 on-d"><div class="bg"><video class="vid inv" src="../assets/video/mapeamento-rosto.mp4" autoplay muted loop playsinline></video></div>
+<h2 class="big">Antes do traço, o <em>olhar.</em></h2>
+<div class="foot"><p class="l" style="max-width:44ch">Vamos fazer o mapeamento do seu rosto? Eu leio as suas proporções, a sua expressão e o seu jeito de olhar, e só então desenho.</p><a class="btn" href="#">Agendar minha avaliação</a></div></section>
+
+<!-- 7 -->
+<div class="lab" id="o7"><span>7 · Receituário</span><span>Folha de bloco: o que eu observo à esquerda, o que eu indico à direita.</span></div>
+<section class="opt o7"><div class="pad"><svg class="seal" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.6 3.9 10.8 12 12-8.1 1.2-11.4 5.4-12 12-.6-6.6-3.9-10.8-12-12 8.1-1.2 11.4-5.4 12-12Z"/></svg>
+<h2 class="h" style="max-width:15ch">Vamos fazer o mapeamento do seu <em>rosto?</em></h2>
+<div class="cols"><div><h3>Eu observo</h3><ul><li>Formato do rosto e dos olhos</li><li>Proporção entre os terços</li><li>Simetria natural</li><li>Sua expressão ao falar e sorrir</li></ul></div><i></i><div><h3>Eu indico</h3><ul><li>Onde a sobrancelha começa</li><li>A altura do arco</li><li>O comprimento e o caimento</li><li>O procedimento que faz sentido pra você</li></ul></div></div>
+<p style="margin-top:1.8rem"><a class="btn" href="#">Agendar minha avaliação</a></p></div></section>
+
+<!-- 8 -->
+<div class="lab" id="o8"><span>8 · Dicionário</span><span>A palavra como verbete, com acepções e termos relacionados. Erudito e calmo.</span></div>
+<section class="opt o8"><p class="w">mapeamento</p><p class="ph">/ma·pe·a·men·to/ substantivo masculino</p>
+<ol><li>Leitura das proporções, simetrias e pontos de referência de um rosto, feita antes de qualquer desenho.</li><li>Primeira etapa da avaliação no Studio Thainá Cavalcanti, em que o seu olhar é observado em repouso e em expressão.</li><li>Ponto de partida para um desenho que combina com você, em vez de um molde.</li></ol>
+<div class="rel"><div><b>proporção</b>a relação entre as partes do rosto</div><div><b>simetria</b>o equilíbrio possível entre os dois lados</div><div><b>harmonia</b>quando nada chama mais atenção que o seu olhar</div></div>
+<h2 class="h" style="margin-top:2.4rem;font-size:clamp(1.6rem,3vw,2.4rem)">Vamos fazer o mapeamento do seu <em>rosto?</em></h2><p style="margin-top:1.2rem"><a class="btn" href="#">Agendar minha avaliação</a></p></section>
+
+<!-- 9 -->
+<div class="lab" id="o9"><span>9 · Leia o seu rosto</span><span>Acordeão com cinco leituras e o mapa em movimento fixo ao lado.</span></div>
+<section class="opt o9"><div class="g2">
+<div><h2 class="h">Vamos fazer o mapeamento do seu <em>rosto?</em></h2><p class="l" style="margin:1rem 0 1.6rem">Cinco coisas que eu leio em você antes de desenhar:</p>
+<details open><summary>O formato do rosto</summary><p>Oval, redondo, quadrado, alongado. Cada formato pede um arco, uma altura e uma cauda diferentes.</p></details>
+<details><summary>Os terços</summary><p>Testa, centro e queixo precisam conversar. A sobrancelha ajuda a equilibrar essa conversa.</p></details>
+<details><summary>A distância entre os olhos</summary><p>Define onde a sobrancelha começa para o olhar parecer aberto, descansado e proporcional.</p></details>
+<details><summary>A sua expressão</summary><p>Eu observo você falando e sorrindo, porque o desenho precisa funcionar em movimento, não só parado.</p></details>
+<details><summary>A sua história com ela</summary><p>O que você gosta, o que incomoda, o que quer manter. O mapa é seu, e as escolhas também.</p></details>
+<p style="margin-top:1.6rem"><a class="btn" href="#">Agendar minha avaliação</a></p></div>
+<div class="vw"><video class="vid mul" src="../assets/video/mapeamento-rosto.mp4" autoplay muted loop playsinline></video></div></div></section>
+
+<!-- 10 -->
+<div class="lab" id="o10"><span>10 · Linhas-guia</span><span>Três linhas verticais atravessam o texto e descem até o botão, como as referências do mapa.</span></div>
+<section class="opt o10"><div class="hd"><h2 class="h">Vamos fazer o mapeamento do seu <em>rosto?</em></h2><div class="vw"><video class="vid mul" src="../assets/video/mapeamento-rosto.mp4" autoplay muted loop playsinline></video></div></div>
+<div class="guides"><div><b>Linha do nariz</b>Define onde a sobrancelha começa.</div><div><b>Linha do olhar</b>Define a altura natural do arco.</div><div><b>Linha da diagonal</b>Define onde ela termina e como fecha o olhar.</div></div>
+<p class="cta"><a class="btn" href="#">Agendar minha avaliação</a></p></section>
+
+<!-- 11 -->
+<div class="lab" id="o11"><span>11 · Janela em arco</span><span>O mapa emoldurado por um arco, como um espelho. Texto à esquerda em itálico.</span></div>
+<section class="opt o11"><div class="g2">
+<div class="stack"><h2 class="h">Seu rosto tem um <em>mapa.</em></h2><p class="l">Vamos fazer o mapeamento do seu rosto? Eu leio proporção, simetria e expressão, e traduzo tudo isso em uma sobrancelha que parece sua desde o primeiro dia.</p><a class="btn" href="#">Agendar minha avaliação</a></div>
+<div class="arch"><video class="vid mul" src="../assets/video/mapeamento-rosto.mp4" autoplay muted loop playsinline></video></div></div></section>
+
+<!-- 12 -->
+<div class="lab" id="o12"><span>12 · Três gestos</span><span>Três verbos em tipografia enorme. Cada linha se desloca ao passar o mouse.</span></div>
+<section class="opt o12 on-d"><h2 class="h" style="max-width:18ch;margin-bottom:2rem">Vamos fazer o mapeamento do seu <em>rosto?</em></h2>
+<div class="row"><b>Observar.</b><p>Seu rosto em repouso e em expressão, de frente e de perfil.</p></div>
+<div class="row"><b>Medir.</b><p>Proporções, simetrias e pontos de referência, um a um.</p></div>
+<div class="row"><b>Desenhar.</b><p>Um traço que sai do seu rosto, e não de um molde.</p></div>
+<p style="margin-top:2rem"><a class="btn" href="#">Agendar minha avaliação</a></p></section>
+
+<!-- 13 -->
+<div class="lab" id="o13"><span>13 · Se você sente que…</span><span>Tabela de dúvidas reais e o que o mapeamento responde. Foco em conversão.</span></div>
+<section class="opt o13"><h2 class="h" style="max-width:18ch">Vamos fazer o mapeamento do seu <em>rosto?</em></h2>
+<table><thead><tr><th>Se você sente que…</th><th>O mapeamento mostra…</th></tr></thead><tbody>
+<tr><td>Minhas sobrancelhas são desiguais.</td><td>O que é simetria natural e o que dá para equilibrar, medido, não no olho.</td></tr>
+<tr><td>Não sei que formato combina comigo.</td><td>A leitura das suas proporções e o desenho que valoriza o seu olhar.</td></tr>
+<tr><td>Tenho medo de ficar com cara de outra pessoa.</td><td>Um desenho que parte do seu rosto e passa pela sua aprovação antes de começar.</td></tr>
+<tr><td>Já fiz e não gostei do resultado.</td><td>Onde os pontos de referência estavam fora do lugar e como corrigir.</td></tr></tbody></table>
+<p style="margin-top:2rem"><a class="btn" href="#">Agendar minha avaliação</a></p></section>
+
+<!-- 14 -->
+<div class="lab" id="o14"><span>14 · Medidor</span><span>Um controle desliza uma linha pelo rosto e o texto muda conforme a altura. Interativo.</span></div>
+<section class="opt o14"><div class="g2">
+<div class="fig" id="fig14"><video class="vid mul" src="../assets/video/mapeamento-rosto.mp4" autoplay muted loop playsinline></video><div class="ln"></div></div>
+<div><h2 class="h">Vamos fazer o mapeamento do seu <em>rosto?</em></h2>
+<label for="r14" class="l" style="display:block;margin-top:1rem">Deslize a linha pelo rosto:</label>
+<input id="r14" type="range" min="4" max="96" value="38">
+<div class="out" id="out14" aria-live="polite"></div>
+<a class="btn" href="#">Agendar minha avaliação</a></div></div></section>
+
+<!-- 15 -->
+<div class="lab" id="o15"><span>15 · A sua ficha</span><span>Um cartão com os campos do mapa. Atenção: pressupõe que a Thainá entregue a ficha à cliente; confirmar com ela.</span></div>
+<section class="opt o15 on-d"><div class="g2">
+<div class="stack"><h2 class="h">Vamos fazer o mapeamento do seu <em>rosto?</em></h2><p class="l">Eu registro cada medida do seu rosto e indico o desenho que faz sentido. Você entende o porquê de cada escolha antes de começar.</p><a class="btn" href="#">Agendar minha avaliação</a></div>
+<div class="card"><h3>O seu mapa</h3>
+<div class="f"><span>Formato do rosto</span><i></i><em>oval</em></div><div class="f"><span>Início</span><i></i><em>alinhado ao nariz</em></div><div class="f"><span>Arco</span><i></i><em>suave, alto</em></div><div class="f"><span>Fim</span><i></i><em>na diagonal</em></div><div class="f"><span>Desenho indicado</span><i></i><em>fio a fio</em></div>
+<small>Exemplo ilustrativo.</small></div></div></section>
+
+<div style="height:48px"></div>
+<script>
+// 2
+(function(){const ph=document.getElementById('ph2');document.querySelectorAll('.o2 [data-p]').forEach(b=>{const s=()=>ph.dataset.on=b.dataset.p;b.addEventListener('mouseenter',s);b.addEventListener('focus',s);b.addEventListener('click',s)})})();
+// 3
+(function(){const bands=[...document.querySelectorAll('#fig3 .band')],bt=[...document.querySelectorAll('.o3 [data-b]')];bt.forEach(b=>b.addEventListener('click',()=>{bt.forEach((x,i)=>{x.classList.toggle('on',x===b);bands[i].classList.toggle('on',x===b)})}))})();
+// 5
+(function(){const l=document.getElementById('lens5');const mv=e=>{const r=l.getBoundingClientRect();l.style.setProperty('--x',(e.clientX-r.left)+'px');l.style.setProperty('--y',(e.clientY-r.top)+'px');l.classList.add('act')};l.addEventListener('pointermove',mv);l.addEventListener('pointerdown',mv);l.addEventListener('pointerleave',()=>l.classList.remove('act'))})();
+// 14
+(function(){const r=document.getElementById('r14'),f=document.getElementById('fig14'),o=document.getElementById('out14');
+const T=[[33,'Terço superior','Da linha do cabelo até a altura das sobrancelhas. Mostra quanto espaço a testa dá para o desenho respirar.'],[66,'Terço médio','Das sobrancelhas à base do nariz. É aqui que o arco, o início e a cauda se resolvem.'],[101,'Terço inferior','Da base do nariz ao queixo. Ajuda a equilibrar o conjunto e a sensação de harmonia.']];
+const u=()=>{const v=+r.value;f.style.setProperty('--p',v+'%');const t=T.find(x=>v<x[0]);o.innerHTML='<b>'+t[1]+'</b>'+t[2]};r.addEventListener('input',u);u()})();
+</script>
+</body>
+</html>
