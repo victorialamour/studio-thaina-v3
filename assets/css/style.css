@@ -1190,3 +1190,11 @@ a{text-underline-offset:.22em}
 .scale::after{content:"";position:absolute;left:0;right:0;top:5px;height:11px;background:repeating-linear-gradient(90deg,var(--ink) 0 1px,transparent 1px 10%);opacity:.35}
 .scale i{position:absolute;top:3px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:#C9696E;border:2px solid #FFFAF4;box-shadow:0 1px 4px rgba(35,39,31,.4)}
 @media (prefers-reduced-motion:reduce){.sim__scan{animation:none;top:50%}.sim__steps li[data-s="run"]::before{animation:none}}
+
+.sim__send{display:grid;gap:.8rem;justify-items:start;margin-top:.4rem}
+.sim__consent{font-size:.82rem;color:var(--muted);max-width:46ch}
+.sim__ok{display:grid;grid-template-columns:auto 1fr;gap:.7rem;align-items:start;font-size:.84rem;line-height:1.5;color:var(--ink);max-width:52ch;cursor:pointer}
+.sim__ok input{width:18px;height:18px;margin-top:2px;accent-color:var(--rose-deep)}
+.sim__send .pill[disabled]{opacity:.45;cursor:not-allowed}
+.sim__fact{display:block;margin-top:.1rem;font-size:.84rem;color:var(--rose-deep)}
+.sim__fact::before{content:"Você sabia? ";font-weight:600}

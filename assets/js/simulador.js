@@ -29,7 +29,7 @@
 
   async function run (blob) {
     stage.classList.remove('is-done'); stage.classList.add('is-run'); stage.dataset.has = '1';
-    result.hidden = true; save.hidden = true; resetSteps(); mark(1, 'run');
+    result.hidden = true; save.hidden = true; resetSteps(); { const o = $('#simOk'), b = $('#simSend'); if (o) o.checked = false; if (b) b.disabled = true; } mark(1, 'run');
     say('Lendo o seu rosto… na primeira vez demora alguns segundos.');
     try {
       const bmp = await createImageBitmap(blob, { imageOrientation: 'from-image' });
@@ -124,9 +124,10 @@
   function show (o) {
     const [a, b, c] = o.thirds;
     reads.innerHTML =
-      '<li><b>Terços do rosto</b><div class="bar3" role="img" aria-label="Superior ' + f(a) + '%, médio ' + f(b) + '%, inferior ' + f(c) + '%"><i style="flex:' + a + '"><em>' + f(a) + '%</em></i><i style="flex:' + b + '"><em>' + f(b) + '%</em></i><i style="flex:' + c + '"><em>' + f(c) + '%</em></i></div><span>Superior, médio e inferior, medidos nesta foto.</span></li>' +
-      '<li><b>Distância entre os olhos</b><div class="scale"><i style="left:' + pos(o.eyes, .6, 1.6) + '%"></i></div><span>' + c1(o.eyes) + ' vez a largura de um olho.</span></li>' +
-      '<li><b>Proporção do rosto</b><div class="scale"><i style="left:' + pos(o.shape, .6, 1) + '%"></i></div><span>Largura sobre altura: ' + c1(o.shape) + '.</span></li>';
+      '<li><b>Terços do rosto</b><div class="bar3" role="img" aria-label="Superior ' + f(a) + '%, médio ' + f(b) + '%, inferior ' + f(c) + '%"><i style="flex:' + a + '"><em>' + f(a) + '%</em></i><i style="flex:' + b + '"><em>' + f(b) + '%</em></i><i style="flex:' + c + '"><em>' + f(c) + '%</em></i></div><span>Superior, médio e inferior, medidos nesta foto.</span><span class="sim__fact">Na teoria clássica de proporção os três terços seriam iguais. Quase ninguém é assim, e isso faz parte do que torna cada rosto único.</span></li>' +
+      '<li><b>Distância entre os olhos</b><div class="scale"><i style="left:' + pos(o.eyes, .6, 1.6) + '%"></i></div><span>' + c1(o.eyes) + ' vez a largura de um olho.</span><span class="sim__fact">Uma referência muito citada é que entre os olhos caiba cerca de um olho. Variar disso é comum e normal.</span></li>' +
+      '<li><b>Proporção do rosto</b><div class="scale"><i style="left:' + pos(o.shape, .6, 1) + '%"></i></div><span>Largura sobre altura: ' + c1(o.shape) + '.</span><span class="sim__fact">É só uma medida de proporção. Ela não define um "tipo" de rosto.</span></li>' +
+      '<li><b>Início, arco e fim</b><span>Os três pontos de referência que aparecem em cada sobrancelha na imagem.</span><span class="sim__fact">Esses pontos são usados como ponto de partida em qualquer rosto. Onde o desenho fica de verdade depende da avaliação.</span></li>';
     cta.href = 'https://wa.me/5581992901559?text=' + encodeURIComponent('Oi Thainá, fiz o mapa do rosto no site (terços ' + f(a) + '/' + f(b) + '/' + f(c) + ') e quero agendar uma avaliação de verdade.');
     result.hidden = false; save.hidden = false;
   }
@@ -136,4 +137,21 @@
     canvas.toBlob(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'meu-mapa-studio-thaina.png'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 4000); track('simulador', 'salvar'); }, 'image/png');
   });
   cta.addEventListener('click', () => track('simulador', 'agendar'));
+  const send = $('#simSend'), ok = $('#simOk');
+  ok.addEventListener('change', () => { send.disabled = !ok.checked; });
+  send.addEventListener('click', () => {
+    if (!ok.checked) return;
+    canvas.toBlob(async blob => {
+      const msg = cta.href.split('text=')[1] ? decodeURIComponent(cta.href.split('text=')[1]) : 'Oi Thainá, fiz o mapa do rosto no site.';
+      const fileObj = new File([blob], 'meu-mapa-studio-thaina.png', { type: 'image/png' });
+      track('simulador', 'enviar');
+      try {
+        if (navigator.canShare && navigator.canShare({ files: [fileObj] })) { await navigator.share({ files: [fileObj], text: msg }); return; }
+      } catch (e) { if (e && e.name === 'AbortError') return; }
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'meu-mapa-studio-thaina.png'; a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+      window.open(cta.href, '_blank', 'noopener');
+      say('A imagem foi baixada. Anexe-a na conversa com a Thainá que acabou de abrir.');
+    }, 'image/png');
+  });
 })();
