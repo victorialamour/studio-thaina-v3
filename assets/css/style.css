@@ -1125,3 +1125,4 @@ a{text-underline-offset:.22em}
 .studio__pic img[src*="fachada"]{object-position:50% 38%}
 .cx__pt img[src*="aperfeicoamento"]{object-position:50% 30%;transform-origin:50% 40%;transform:scale(1.2) translateX(-8%)}
 .cx__pt img[src*="aperfeicoamento"]{scale:1.2;translate:-7% 0;transform-origin:50% 40%}
+.cx__pt img[src*="aperfeicoamento"]{scale:1.12;translate:3.5% 0;object-position:50% 22%;transform-origin:50% 40%}
