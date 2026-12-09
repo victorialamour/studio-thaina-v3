@@ -1304,3 +1304,17 @@ p{max-width:68ch}
 .foot__col h3{font:700 .8125rem "Plus Jakarta Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;margin:0 0 .4rem;color:#fff}
 .foot__bottom{max-width:1100px;margin:0 auto;padding:1.4rem 0 1.8rem;border-top:1px solid #2A2824;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;color:#B9B4AA;font-size:.875rem}
 @media (max-width:780px){.foot__top{grid-template-columns:1fr 1fr}.foot__top>div:first-child{grid-column:1/-1}}
+
+/* v5.1 · cores da marca (rosa, creme, oliva) em tons mais claros */
+:root{--hd-ink:#3A4033;--hd-sub:#626958}
+.eb{color:var(--rose-deep)}
+.rev{background:#FFFCF8}
+.rev blockquote p{color:var(--hd-ink)}
+.endcta{background:#F2DFD1}
+.endcta .eb{color:var(--rose-deep)}
+.foot{background:#626958;color:#F7EEE6}
+.foot a{color:#F7EEE6}
+.foot__about,.foot__bottom{color:#E6DACB}
+.foot__col h3{color:#F2C9C7}
+.foot__bottom{border-top-color:rgba(247,238,230,.25)}
+.foot__brand svg{color:#F2C9C7}
