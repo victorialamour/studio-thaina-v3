@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>10 opções · Qual técnica combina com você</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#23271F;--body:#4F5548;--muted:#626958;--rose:#CA8486;--rose-deep:#8A4C50;--rose-light:#F2C9C7;--tint:#F7E9E6;--sand:#F3E8DC;--paper:#FFFCF8;--line:#E6D6C8;--olive:#4A5042;--olive-2:#626958;--cream:#F7EEE6}
+*{box-sizing:border-box;margin:0}
+body{font:400 1rem/1.65 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--body);background:var(--cream);-webkit-font-smoothing:antialiased}
+:focus-visible{outline:2px solid var(--rose-deep);outline-offset:3px}
+.top{max-width:1120px;margin:0 auto;padding:clamp(2rem,5vw,4rem) 1.2rem 1rem}
+.top h1{font:300 clamp(2.2rem,5vw,3.4rem)/1.05 "Fraunces",Georgia,serif;letter-spacing:-.025em;color:var(--ink)}
+.top p{margin-top:.8rem;max-width:62ch}
+.opt{max-width:1120px;margin:0 auto;padding:clamp(1.6rem,4vw,3rem) 1.2rem}
+.opt+.opt{border-top:1px solid var(--line)}
+.opt__head{display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap;margin-bottom:1.1rem}
+.opt__n{font:300 2.4rem/1 "Fraunces",serif;color:var(--rose-deep)}
+.opt__t{font-weight:700;color:var(--ink)}
+.opt__why{flex-basis:100%;font-size:.9375rem;color:var(--muted);max-width:75ch}
+.stage{border-radius:28px;overflow:hidden;background:var(--olive);color:#FBF4EC;position:relative}
+.stage.light{background:var(--tint);color:var(--ink)}
+.in{padding:clamp(1.6rem,4vw,3.2rem)}
+/* títulos */
+.eb{font:700 .8125rem/1 "Plus Jakarta Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--rose-light);margin-bottom:.9rem;display:block}
+.light .eb{color:var(--rose-deep)}
+.t{font:300 clamp(2.2rem,4.4vw,3.5rem)/1.04 "Fraunces",Georgia,serif;letter-spacing:-.025em;text-wrap:balance}
+.t em{font-style:italic;color:var(--rose-light)}.light .t em{color:var(--rose-deep)}
+.sub{margin-top:1rem;max-width:34ch;color:#EADFD3}.light .sub{color:var(--body)}
+/* maquete do chat */
+.chat{width:100%;max-width:360px;border-radius:16px;overflow:hidden;background:#0B141A;color:#E9EDEF;font:400 14px/1.4 "Segoe UI",Helvetica,Arial,sans-serif;box-shadow:0 30px 60px -30px rgba(0,0,0,.55)}
+.chat__bar{display:flex;gap:.6rem;align-items:center;padding:.55rem .8rem;background:#202C33}
+.chat__av{width:34px;height:34px;border-radius:50%;background:var(--rose-light);display:grid;place-items:center;color:var(--rose-deep);font-size:.8rem;font-weight:700}
+.chat__bar b{display:block;font-weight:600;line-height:1.1}.chat__bar small{color:#8696A0;font-size:12px}
+.chat__feed{padding:12px;display:grid;gap:6px;min-height:230px;align-content:start}
+.m{max-width:86%;padding:7px 9px;border-radius:8px;border-top-left-radius:0;background:#202C33}
+.o{justify-self:start;padding:8px 12px;border-radius:8px;background:#202C33;color:#53BDEB;font-weight:600;width:86%;text-align:center}
+.chat--sm{max-width:300px}
+.stack{display:grid;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+@media (min-width:860px){.g57{grid-template-columns:5fr 6fr}.g75{grid-template-columns:6fr 5fr}.g66{grid-template-columns:1fr 1fr}}
+.chatwrap{display:grid;justify-items:center}
+/* 1 sticky lateral */ .o1 .chatwrap{justify-items:end}
+/* 2 vertical */
+.o2 .row{display:grid;grid-template-columns:auto 1fr;gap:clamp(1rem,3vw,2.5rem);align-items:stretch}
+.o2 .vt{writing-mode:vertical-rl;transform:rotate(180deg);font:300 clamp(2.4rem,5.4vw,4.6rem)/1 "Fraunces",serif;letter-spacing:-.02em;white-space:nowrap}
+.o2 .vt em{font-style:italic;color:var(--rose-light)}
+.o2 .side{display:grid;gap:1rem;align-content:space-between;justify-items:start}
+/* 3 passos */
+.steps{list-style:none;padding:0;margin:1.6rem 0 0;display:grid;gap:0;max-width:34ch}
+.steps li{display:grid;grid-template-columns:2.2rem 1fr;gap:.8rem;padding:.85rem 0;border-top:1px solid rgba(247,238,230,.25);font-weight:600}
+.steps li:last-child{border-bottom:1px solid rgba(247,238,230,.25)}
+.steps i{font:300 1.3rem/1 "Fraunces",serif;font-style:normal;color:var(--rose-light)}
+/* 4 deslocado */
+.o4 .stage{overflow:visible}
+.o4 .stack{align-items:start}
+.o4 .chatwrap{transform:translateY(clamp(0px,6vw,70px));margin-bottom:clamp(0px,6vw,70px)}
+.o4 .stage{margin-bottom:0}
+/* 5 espelho + seta */
+.arrow{display:flex;align-items:center;gap:.6rem;margin-top:1.4rem;color:var(--rose-light);font-weight:600}
+.arrow svg{width:46px;height:20px;flex:none}
+/* 6 chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.4rem;max-width:34ch}
+.chips span{padding:.5rem .95rem;border:1px solid rgba(247,238,230,.45);border-radius:999px;font-size:.9375rem;font-weight:500}
+.light .chips span{border-color:var(--rose-deep);color:var(--rose-deep)}
+/* 7 progresso */
+.prog{display:flex;gap:.5rem;margin-top:1.6rem;align-items:center;font-size:.875rem;font-weight:600;color:#EADFD3}
+.prog i{width:34px;height:4px;border-radius:2px;background:rgba(247,238,230,.3)}.prog i:first-of-type{background:var(--rose-light)}
+/* 8 mapa de respostas */
+.map{margin-top:1.5rem;display:grid;max-width:38ch}
+.map div{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-top:1px solid rgba(247,238,230,.25)}
+.map div:last-child{border-bottom:1px solid rgba(247,238,230,.25)}
+.map span:first-child{color:#EADFD3}.map span:last-child{font-weight:600}
+/* 9 editorial */
+.big{font:300 clamp(6rem,16vw,12rem)/.8 "Fraunces",serif;color:rgba(138,76,80,.18);letter-spacing:-.05em;margin-bottom:-.5rem}
+.o9 .chat{transform:rotate(2.2deg)}
+/* 10 meio a meio */
+.o10 .stage{background:linear-gradient(90deg,var(--tint) 0 50%,var(--olive) 50% 100%);color:var(--ink)}
+.o10 .left{padding:clamp(1.6rem,4vw,3.2rem)}
+.o10 .right{padding:clamp(1.6rem,4vw,3.2rem) clamp(1.6rem,4vw,3.2rem) 0;display:grid;align-items:end;justify-items:center;color:#FBF4EC}
+.o10 .chat{border-bottom-left-radius:0;border-bottom-right-radius:0;margin-bottom:0}
+.o10 .t{color:var(--ink)}
+@media (max-width:859px){.o10 .stage{background:var(--tint)}.o10 .right{background:var(--olive)}.o2 .row{grid-template-columns:1fr}.o2 .vt{writing-mode:horizontal-tb;transform:none}.o4 .chatwrap{transform:none;margin:0}}
+.o10 .grid{display:grid}
+@media (min-width:860px){.o10 .grid{grid-template-columns:1fr 1fr}}
+
+/* fundo suave em vez do verde forte */
+.stage,.stage.light{background:#F1DBD3;color:var(--ink)}
+.eb{color:var(--rose-deep)}
+.t em,.o2 .vt em{color:var(--rose-deep)}
+.sub{color:var(--body)}
+.steps li,.steps li:last-child,.map div,.map div:last-child{border-color:rgba(138,76,80,.3)}
+.steps i{color:var(--rose-deep)}
+.map span:first-child{color:var(--body)}
+.arrow{color:var(--rose-deep)}
+.chips span{border-color:var(--rose-deep);color:var(--rose-deep)}
+.prog{color:var(--body)}.prog i{background:rgba(138,76,80,.25)}.prog i:first-of-type{background:var(--rose-deep)}
+.o10 .stage{background:linear-gradient(90deg,#F9EEE9 0 50%,#E3BDB6 50% 100%)}
+.o10 .right{color:var(--ink)}
+@media (max-width:859px){.o10 .stage{background:#F9EEE9}.o10 .right{background:#E3BDB6}}
+</style>
+</head>
+<body>
+
+<div class="top">
+<h1>10 jeitos de colocar o título de lado</h1>
+<p>Cada opção usa o mesmo conteúdo da seção "Qual técnica combina com você?", com o título ao lado da conversa de WhatsApp. O chat de cada maquete é só uma amostra do visual, não é o quiz de verdade. Escolha um número e eu aplico na página. No celular, todas empilham: título em cima, conversa embaixo.</p>
+</div>
+
+<!-- 1 -->
+<section class="opt o1"><div class="opt__head"><span class="opt__n">1</span><span class="opt__t">Título fixo à esquerda</span><p class="opt__why">Neurodesign: o olhar entra pela esquerda e desce (padrão em F). O título fica ancorado enquanto a conversa avança, então a pessoa nunca perde "o que estou fazendo aqui".</p></div>
+<div class="stage"><div class="in stack g57"><div><h2 class="t">Qual técnica combina com <em>você?</em></h2><p class="sub">Escolha o que mais te incomoda e eu te mostro por onde começar.</p></div><div class="chatwrap">
+<div class="chat"><div class="chat__bar"><span class="chat__av">T</span><span><b>Thainá Cavalcanti</b><small>online</small></span></div><div class="chat__feed"><div class="m">Oi! O que mais te incomoda hoje?</div><div class="o">Falhas na sobrancelha</div><div class="o">Sem desenho definido</div><div class="o">Cílios sem curvatura</div></div></div></div></div></div></section>
+
+<!-- 2 -->
+<section class="opt o2"><div class="opt__head"><span class="opt__n">2</span><span class="opt__t">Título vertical na borda</span><p class="opt__why">Neurodesign: texto grande na vertical vira "marca" visual, fácil de lembrar, e libera a coluna do meio para a conversa. Contraste de escala chama atenção sem precisar de cor extra.</p></div>
+<div class="stage"><div class="in"><div class="row"><div class="vt">Qual técnica combina com <em>você?</em></div><div class="side"><p class="sub" style="margin:0">Escolha o que mais te incomoda e eu te mostro por onde começar.</p><div class="chat chat--sm"><div class="chat__bar"><span class="chat__av">T</span><span><b>Thainá Cavalcanti</b><small>online</small></span></div><div class="chat__feed"><div class="m">Oi! O que mais te incomoda hoje?</div><div class="o">Falhas na sobrancelha</div><div class="o">Sem desenho definido</div></div></div></div></div></div></div></section>
+
+<!-- 3 -->
+<section class="opt o3"><div class="opt__head"><span class="opt__n">3</span><span class="opt__t">Título + três passos</span><p class="opt__why">Neurodesign: gradiente de meta. Mostrar "são 3 passos" antes de começar reduz a incerteza e aumenta a chance de a pessoa terminar o quiz.</p></div>
+<div class="stage"><div class="in stack g57"><div><h2 class="t">Qual técnica combina com <em>você?</em></h2><ol class="steps"><li><i>1</i>Escolha o que te incomoda</li><li><i>2</i>Veja a técnica indicada</li><li><i>3</i>Agende a avaliação</li></ol></div><div class="chatwrap"><div class="chat"><div class="chat__bar"><span class="chat__av">T</span><span><b>Thainá Cavalcanti</b><small>online</small></span></div><div class="chat__feed"><div class="m">Passo 1: o que mais te incomoda?</div><div class="o">Falhas na sobrancelha</div><div class="o">Sem desenho definido</div><div class="o">Cílios sem curvatura</div></div></div></div></div></div></section>
+
+<!-- 4 -->
+<section class="opt o4"><div class="opt__head"><span class="opt__n">4</span><span class="opt__t">Conversa que "escapa" da caixa</span><p class="opt__why">Neurodesign: o que quebra o alinhamento chama o olho primeiro (efeito de isolamento). O chat desce para fora do bloco e vira o ponto focal; o título dá o contexto.</p></div>
+<div class="stage"><div class="in stack g57"><div><h2 class="t">Qual técnica combina com <em>você?</em></h2><p class="sub">Escolha o que mais te incomoda e eu te mostro por onde começar.</p></div><div class="chatwrap"><div class="chat"><div class="chat__bar"><span class="chat__av">T</span><span><b>Thainá Cavalcanti</b><small>online</small></span></div><div class="chat__feed"><div class="m">Oi! O que mais te incomoda hoje?</div><div class="o">Falhas na sobrancelha</div><div class="o">Sem desenho definido</div><div class="o">Cílios sem curvatura</div></div></div></div></div></div></section>
+
+<!-- 5 -->
+<section class="opt o5"><div class="opt__head"><span class="opt__n">5</span><span class="opt__t">Chat à esquerda, título à direita, com seta</span><p class="opt__why">Neurodesign: pista direcional. A seta aponta para a conversa e diz o que fazer ("toque numa opção"), o que tira a dúvida de que aquilo é clicável.</p></div>
+<div class="stage"><div class="in stack g75"><div class="chatwrap" style="order:0"><div class="chat"><div class="chat__bar"><span class="chat__av">T</span><span><b>Thainá Cavalcanti</b><small>online</small></span></div><div class="chat__feed"><div class="m">Oi! O que mais te incomoda hoje?</div><div class="o">Falhas na sobrancelha</div><div class="o">Sem desenho definido</div><div class="o">Cílios sem curvatura</div></div></div></div><div><h2 class="t">Qual técnica combina com <em>você?</em></h2><p class="sub">Escolha o que mais te incomoda e eu te mostro por onde começar.</p><p class="arrow"><svg viewBox="0 0 46 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M45 10H2M9 3l-7 7 7 7"/></svg>Toque em uma opção</p></div></div></div></section>
+
+<!-- 6 -->
+<section class="opt o6"><div class="opt__head"><span class="opt__n">6</span><span class="opt__t">Título com as opções em pílulas</span><p class="opt__why">Neurodesign: pré-visualização. Ver as respostas possíveis antes de abrir a conversa diminui a carga de decisão; a pessoa já sabe que existe uma que é "dela".</p></div>
+<div class="stage light"><div class="in stack g57"><div><span class="eb">Escolha. Compare. Decida.</span><h2 class="t">Qual técnica combina com <em>você?</em></h2><div class="chips"><span>Falhas</span><span>Sem desenho</span><span>Cílios retos</span><span>Quero algo natural</span></div></div><div class="chatwrap"><div class="chat"><div class="chat__bar"><span class="chat__av">T</span><span><b>Thainá Cavalcanti</b><small>online</small></span></div><div class="chat__feed"><div class="m">Oi! O que mais te incomoda hoje?</div><div class="o">Falhas na sobrancelha</div><div class="o">Sem desenho definido</div></div></div></div></div></div></section>
+
+<!-- 7 -->
+<section class="opt o7"><div class="opt__head"><span class="opt__n">7</span><span class="opt__t">Título com barra de progresso</span><p class="opt__why">Neurodesign: feedback de progresso. A barra mostra em que etapa a pessoa está e cria vontade de completar (efeito Zeigarnik: tarefa iniciada incomoda se ficar aberta).</p></div>
+<div class="stage"><div class="in stack g57"><div><h2 class="t">Qual técnica combina com <em>você?</em></h2><p class="sub">Escolha o que mais te incomoda e eu te mostro por onde começar.</p><p class="prog"><i></i><i></i><i></i><span>Passo 1 de 3</span></p></div><div class="chatwrap"><div class="chat"><div class="chat__bar"><span class="chat__av">T</span><span><b>Thainá Cavalcanti</b><small>online</small></span></div><div class="chat__feed"><div class="m">Oi! O que mais te incomoda hoje?</div><div class="o">Falhas na sobrancelha</div><div class="o">Sem desenho definido</div><div class="o">Cílios sem curvatura</div></div></div></div></div></div></section>
+
+<!-- 8 -->
+<section class="opt o8"><div class="opt__head"><span class="opt__n">8</span><span class="opt__t">Título + mapa "queixa → técnica"</span><p class="opt__why">Neurodesign: chunking e prova de valor. Uma tabela curta mostra o que a pessoa vai ganhar (a resposta) e dá motivo para responder. Atenção: o mapa abaixo é ilustrativo, o conteúdo real precisa da validação da Thainá.</p></div>
+<div class="stage"><div class="in stack g57"><div><h2 class="t">Qual técnica combina com <em>você?</em></h2><div class="map"><div><span>Falhas e assimetria</span><span>Design personalizado</span></div><div><span>Sem desenho definido</span><span>Micropigmentação</span></div><div><span>Olhar sem destaque</span><span>Lash lifting</span></div></div></div><div class="chatwrap"><div class="chat"><div class="chat__bar"><span class="chat__av">T</span><span><b>Thainá Cavalcanti</b><small>online</small></span></div><div class="chat__feed"><div class="m">Oi! O que mais te incomoda hoje?</div><div class="o">Falhas na sobrancelha</div><div class="o">Sem desenho definido</div></div></div></div></div></div></section>
+
+<!-- 9 -->
+<section class="opt o9"><div class="opt__head"><span class="opt__n">9</span><span class="opt__t">Editorial com número grande</span><p class="opt__why">Neurodesign: hierarquia por escala. O número gigante e translúcido organiza a página como revista (seção 01) e o chat levemente inclinado parece um objeto real, não um formulário.</p></div>
+<div class="stage light"><div class="in stack g57"><div><div class="big" aria-hidden="true">01</div><h2 class="t">Qual técnica combina com <em>você?</em></h2><p class="sub">Escolha o que mais te incomoda e eu te mostro por onde começar.</p></div><div class="chatwrap"><div class="chat"><div class="chat__bar"><span class="chat__av">T</span><span><b>Thainá Cavalcanti</b><small>online</small></span></div><div class="chat__feed"><div class="m">Oi! O que mais te incomoda hoje?</div><div class="o">Falhas na sobrancelha</div><div class="o">Sem desenho definido</div><div class="o">Cílios sem curvatura</div></div></div></div></div></div></section>
+
+<!-- 10 -->
+<section class="opt o10"><div class="opt__head"><span class="opt__n">10</span><span class="opt__t">Meio a meio: rosa claro e oliva</span><p class="opt__why">Neurodesign: duas zonas de cor separam "ler" e "agir". O chat nasce do chão da seção, ancorado, e o título descansa num fundo claro de alto contraste.</p></div>
+<div class="stage"><div class="grid"><div class="left"><h2 class="t">Qual técnica combina com <em>você?</em></h2><p class="sub" style="color:var(--body)">Escolha o que mais te incomoda e eu te mostro por onde começar.</p></div><div class="right"><div class="chat"><div class="chat__bar"><span class="chat__av">T</span><span><b>Thainá Cavalcanti</b><small>online</small></span></div><div class="chat__feed"><div class="m">Oi! O que mais te incomoda hoje?</div><div class="o">Falhas na sobrancelha</div><div class="o">Sem desenho definido</div><div class="o">Cílios sem curvatura</div></div></div></div></div></div></section>
+
+</body>
+</html>
