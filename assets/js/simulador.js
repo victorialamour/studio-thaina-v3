@@ -118,13 +118,11 @@
     const [a, b, c] = o.thirds, mx = Math.max(a, b, c), mn = Math.min(a, b, c);
     const names = ['superior', 'médio', 'inferior'];
     const big = names[o.thirds.indexOf(mx)];
-    const th = mx - mn <= 6 ? 'Os três terços estão equilibrados.' : 'O terço ' + big + ' é o mais longo. O desenho pode ajudar a equilibrar essa proporção.';
-    const ey = o.eyes < .95 ? 'olhos mais próximos: começar a sobrancelha um pouco mais afastada do nariz abre o olhar.' : o.eyes > 1.15 ? 'olhos mais afastados: começar a sobrancelha um pouco mais perto do nariz aproxima o olhar.' : 'olhos em distância equilibrada.';
-    const sh = o.shape < .74 ? 'um rosto mais alongado' : o.shape > .86 ? 'um rosto mais arredondado' : 'proporção de largura e altura equilibrada';
+    const th = mx - mn <= 6 ? 'Os três terços aparecem próximos entre si nesta foto.' : 'Nesta foto, o terço ' + big + ' aparece como o mais longo.';
     reads.innerHTML =
       '<li><b>Terços do rosto</b><span>' + f(a) + '% · ' + f(b) + '% · ' + f(c) + '%. ' + th + '</span></li>' +
-      '<li><b>Distância entre os olhos</b><span>' + o.eyes.toFixed(2).replace('.', ',') + ' vez(es) a largura de um olho: ' + ey + '</span></li>' +
-      '<li><b>Proporção do rosto</b><span>Largura sobre altura em ' + o.shape.toFixed(2).replace('.', ',') + ': ' + sh + '.</span></li>';
+      '<li><b>Distância entre os olhos</b><span>' + o.eyes.toFixed(2).replace('.', ',') + ' vez a largura de um olho.</span></li>' +
+      '<li><b>Proporção do rosto</b><span>Largura sobre altura: ' + o.shape.toFixed(2).replace('.', ',') + '.</span></li>';
     cta.href = 'https://wa.me/5581992901559?text=' + encodeURIComponent('Oi Thainá, fiz a simulação do mapa no site (terços ' + f(a) + '/' + f(b) + '/' + f(c) + ') e quero agendar uma avaliação de verdade.');
     result.hidden = false; save.hidden = false;
   }
