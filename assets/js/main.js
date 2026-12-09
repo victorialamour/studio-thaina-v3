@@ -361,7 +361,7 @@ function initBooking () {
     if (!h) return say('O studio não abre ' + (d.getDay() === 0 ? 'aos domingos' : 'nesse dia') + '. Escolha outro dia.', true);
     if (time.value === 'manhã' && h[0] >= NOON) return say('Nesse dia o atendimento começa às ' + fmtH(h[0]) + '. Escolha a tarde.', true);
     if (time.value === 'tarde' && h[1] <= NOON) return say('Nesse dia o studio fecha às ' + fmtH(h[1]) + '. Escolha a manhã.', true);
-    return say('Eu confirmo o horário com você pelo WhatsApp.');
+    return say('');
   };
   // como no Espaço Fancy: a barra fica branca depois que a pessoa mexe nela
   [svc, date, time].forEach(el => el.addEventListener('change', () => { form.classList.add('touched'); check(); }));
@@ -371,7 +371,7 @@ function initBooking () {
     e.preventDefault(); if (!check()) return;
     const d = parse(date.value), dm = String(d.getDate()).padStart(2, '0') + '/' + String(d.getMonth() + 1).padStart(2, '0');
     const what = svc.value === 'uma avaliação' ? 'uma avaliação' : svc.value;
-    const text = 'Oi Thainá, vim pelo site e queria saber se tem horário para ' + what + (d.getDay() % 6 === 0 ? ' no ' : ' na ') + DAY_FULL[d.getDay()] + ', ' + dm + ', pela ' + time.value + '.';
+    const text = 'Oi Thainá, vim pelo site e queria saber se tem horário para ' + what + (d.getDay() % 6 === 0 ? ' no ' : ' na ') + DAY_FULL[d.getDay()] + ', ' + dm + ', pela ' + time.value + '. Está livre?';
     window.open('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
   });
 }
