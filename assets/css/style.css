@@ -20,7 +20,7 @@
   --olive:#4A5042;
 
   --f-sans:"Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --f-brand:"Gloock", Georgia, serif;
+  --f-brand:"Fraunces", Georgia, serif;
 
   --r-xl:28px; --r-lg:22px; --r-md:16px; --pill:999px;
   --pad:clamp(1rem,3.2vw,3rem);        /* respiro interno da moldura */
@@ -586,11 +586,11 @@ main>.skew:has(.skew__word){padding:clamp(.9rem,1.6vw,1.2rem) 0;margin-top:0;bor
 .how__photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .how__body{display:flex;flex-direction:column;justify-content:center;gap:1.1rem;padding:clamp(2rem,5vw,4.5rem)}
 .how__star{width:22px;height:22px;fill:var(--rose)}
-.how__quote{margin:0;font-family:"Young Serif",var(--f-brand);font-weight:400;font-size:clamp(2rem,3.6vw,3.2rem);line-height:1.08;letter-spacing:-.02em;color:var(--ink);text-wrap:balance;max-width:16ch}
-.how__punch{margin:0;font-family:"Young Serif",var(--f-brand);font-size:clamp(1.2rem,1.8vw,1.5rem);line-height:1.3;color:var(--rose-deep)}
+.how__quote{margin:0;font-family:var(--f-brand);font-weight:400;font-size:clamp(2rem,3.6vw,3.2rem);line-height:1.08;letter-spacing:-.02em;color:var(--ink);text-wrap:balance;max-width:16ch}
+.how__punch{margin:0;font-family:var(--f-brand);font-size:clamp(1.2rem,1.8vw,1.5rem);line-height:1.3;color:var(--rose-deep)}
 .how__text{display:grid;gap:.8rem;max-width:46ch;margin-top:.6rem;padding-top:1.3rem;border-top:1px solid rgba(35,39,31,.14)}
 .how__text p{margin:0;font-size:1rem;line-height:1.65;color:var(--body);text-wrap:pretty}
-.how__sign{margin:.2rem 0 0;font-family:"Young Serif",var(--f-brand);font-size:1.4rem;color:var(--ink)}
+.how__sign{margin:.2rem 0 0;font-family:var(--f-brand);font-size:1.4rem;color:var(--ink)}
 @media (max-width:900px){.how__card{grid-template-columns:1fr}.how__photo{min-height:0;aspect-ratio:4/3}}
 
 /* Sobre: retrato grande + apresentação em primeira pessoa */
@@ -600,8 +600,8 @@ main>.skew:has(.skew__word){padding:clamp(.9rem,1.6vw,1.2rem) 0;margin-top:0;bor
 .about__photo figcaption{position:absolute;left:1rem;bottom:1rem;display:inline-flex;align-items:center;gap:.5rem;padding:.5rem .8rem;border-radius:4px;background:rgba(255,252,248,.92);font-size:.78rem;font-weight:600;color:var(--ink)}
 .about__photo figcaption svg{width:10px;height:10px;fill:var(--rose)}
 .about .about__text{display:flex;flex-direction:column;gap:0;padding:0;max-width:540px}
-.about__hi{margin:0;font-family:"Young Serif",var(--f-brand);font-size:clamp(1.3rem,2vw,1.7rem);color:var(--rose-deep)}
-.about__name{margin:.1rem 0 0;font-family:"Young Serif",var(--f-brand);font-weight:400;font-size:clamp(2.6rem,5vw,4.4rem);line-height:1;letter-spacing:-.025em;color:var(--ink)}
+.about__hi{margin:0;font-family:var(--f-brand);font-size:clamp(1.3rem,2vw,1.7rem);color:var(--rose-deep)}
+.about__name{margin:.1rem 0 0;font-family:var(--f-brand);font-weight:400;font-size:clamp(2.6rem,5vw,4.4rem);line-height:1;letter-spacing:-.025em;color:var(--ink)}
 .about__lead{margin:1.1rem 0 0;font-size:1.05rem;font-weight:500;color:var(--ink)}
 .about .about__bio{display:grid;gap:.9rem;margin-top:1.6rem;padding-top:1.6rem;border-top:1px solid var(--line)}
 .about .about__bio p{margin:0;font-size:1.02rem;line-height:1.7;color:var(--body);text-wrap:pretty}
@@ -734,7 +734,7 @@ main>.skew:has(.skew__word){--bleed:#fff;background:#fff;border-bottom:1px solid
 :root{--f-display:"Fraunces",Georgia,serif}
 .studio__wrap{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,72px);align-items:center}
 .studio__txt{display:flex;flex-direction:column;justify-content:center;padding:clamp(8px,2vw,24px) 0}
-.studio__title{margin:0 0 clamp(26px,3.6vw,42px);font:400 clamp(2.6rem,5vw,4rem)/1.1 "Pinyon Script","Segoe Script",cursive;color:var(--accent);letter-spacing:0}
+.studio__title{margin:0 0 clamp(26px,3.6vw,42px);font:400 clamp(2.6rem,5vw,4rem)/1.1 "Fraunces",Georgia,serif;color:var(--accent);letter-spacing:0}
 .studio__lead,.studio__text{max-width:48ch;font-size:1.02rem;line-height:1.8;color:var(--body);text-wrap:pretty}
 .studio__lead{margin-bottom:18px;font-size:1.1rem;color:var(--ink)}
 .studio__lead::first-letter{float:left;padding:6px 12px 0 0;font-family:var(--f-brand);font-size:3.9rem;line-height:.8;color:var(--accent)}
@@ -874,7 +874,7 @@ main>.cal{--cx-ink:#1D1C1B;--cx-tx:#55524F;--cx-mut:#6F6B67;--cx-line:#E3E2DE;
 .cal__qs{display:grid;gap:2rem;max-width:620px}
 .cal__q{margin:0}
 .cal__q+.cal__q{padding-top:2rem;border-top:1px solid var(--cx-line)}
-.cal__q p{font:400 italic clamp(1.14rem,1.45vw,1.3rem)/1.5 "Instrument Serif",serif;color:var(--cx-ink)}
+.cal__q p{font:400 italic clamp(1.14rem,1.45vw,1.3rem)/1.5 "Fraunces",Georgia,serif;color:var(--cx-ink)}
 .cal__q footer{display:flex;align-items:center;gap:10px;margin-top:.9rem;font-size:.86rem;color:var(--cx-mut)}
 .cal__q footer b{color:var(--cx-ink);font-weight:600}
 .cal__q footer img,.cal__ini{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:none}
@@ -1318,3 +1318,18 @@ p{max-width:68ch}
 .foot__col h3{color:#F2C9C7}
 .foot__bottom{border-top-color:rgba(247,238,230,.25)}
 .foot__brand svg{color:#F2C9C7}
+
+/* v5.2 · duas famílias só: Fraunces (títulos) e Plus Jakarta Sans (texto e rótulos) */
+.hd__t,.foot__brand{font-family:"Fraunces",Georgia,serif;font-weight:300;font-variation-settings:"opsz" 144;letter-spacing:-.025em;line-height:1.05}
+.hd__t em{font-style:italic}
+.eb,.foot__col h3,.trust i{font-family:"Plus Jakarta Sans",system-ui,sans-serif}
+
+/* v5.3 · um só padrão de título em todas as seções */
+:root{--t-title:clamp(2.25rem,4.6vw,3.5rem)}
+.h2,.studio__title,.cx__h,.hd__t,.sim__txt .hd__t,.visit__place .hd__t{font-family:"Fraunces",Georgia,serif;font-weight:300;font-size:var(--t-title);line-height:1.05;letter-spacing:-.025em;font-variation-settings:"opsz" 144;color:var(--hd-ink);text-wrap:balance}
+.h2 em,.studio__title em,.cx__h em,.hd__t em{font-style:italic}
+.eb{display:block;margin:0 0 .9rem}
+.hd .eb,.foot .eb{margin:0}
+.studio__sign{font-family:"Fraunces",Georgia,serif;font-style:italic;font-weight:300}
+.h3,h3.price__name{font-family:"Fraunces",Georgia,serif;font-weight:300}
+.cx__h{font-size:var(--t-title)!important}
