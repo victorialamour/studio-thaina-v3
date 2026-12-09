@@ -39,7 +39,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&family=Pinyon+Script&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 <script>
   if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
@@ -123,6 +123,12 @@
   </form>
   <p class="check__msg" id="bkMsg" role="status" aria-live="polite"></p>
 </section>
+
+<div class="trust" data-reveal><ul>
+  <li><i>01</i><span><b>+50 alunas formadas</b><small>Cursos presenciais</small></span></li>
+  <li><i>02</i><span><b>Atendimento com hora marcada</b><small>Agende pelo WhatsApp</small></span></li>
+  <li><i>03</i><span><b>Carpina-PE</b><small>Galeria Gomes Santos, sala 05</small></span></li>
+</ul></div>
 
 <section class="skew" aria-label="Serviços do studio">
   <div class="skew__track">
@@ -281,7 +287,8 @@
 <div class="mrule" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.9 6.6 4.9 10.6 12 12-7.1 1.4-11.1 5.4-12 12-.9-6.6-4.9-10.6-12-12C7.100 10.600 11.100 6.600 12 0z"/></svg></div><section class="sim" id="simulador" aria-labelledby="simH">
   <div class="sim__in">
     <div class="sim__txt" data-reveal>
-      <h2 class="h2" id="simH">Antes da cadeira, entenda o seu <em>rosto.</em></h2>
+      <p class="eb">Mapa do rosto</p>
+      <h2 class="hd__t" id="simH">Antes da cadeira, entenda o seu rosto.</h2>
       <p class="sim__lead">Uma sobrancelha bonita nasce das proporções de quem vai usá-la. Este mapa digital lê a sua selfie e mostra, em segundos, como o seu rosto se divide.</p>
       <ul class="sim__why">
         <li><b>Conheça as suas proporções</b><span>Terços do rosto, distância entre os olhos e formato, em medidas fáceis de entender.</span></li>
@@ -328,12 +335,7 @@
 </section>
 
 <div class="mrule" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.9 6.6 4.9 10.6 12 12-7.1 1.4-11.1 5.4-12 12-.9-6.6-4.9-10.6-12-12C7.100 10.600 11.100 6.600 12 0z"/></svg></div><section class="results" id="resultados">
-  <header class="sec-head">
-    <div>
-      <p class="eyebrow" data-reveal>Resultados</p>
-      <h2 class="h2" data-reveal>Clientes reais, antes e <em>depois</em></h2>
-    </div>
-  </header>
+  <div class="hd" data-reveal><p class="eb">Antes e depois</p><h2 class="hd__t">Rostos reais. Resultado real.</h2><p class="hd__s">Clientes atendidas no studio.</p></div>
   <div class="cmp" data-reveal>
     <div class="cmp__stage" style="--pos:50%">
       <img width="1350" height="662" class="cmp__img cmp__img--after" src="assets/img/resultados/split/antes-depois-1-depois.webp" alt="Depois: sobrancelhas preenchidas e com desenho definido" loading="lazy">
@@ -358,9 +360,7 @@
 
 
 <div class="mrule" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.9 6.6 4.9 10.6 12 12-7.1 1.4-11.1 5.4-12 12-.9-6.6-4.9-10.6-12-12C7.100 10.600 11.100 6.600 12 0z"/></svg></div><section class="faq" id="duvidas">
-  <header class="faq__head">
-    <h2 class="h2" data-reveal>Ficou alguma <em>dúvida?</em></h2>
-  </header>
+  <header class="faq__head"><div class="hd" data-reveal><p class="eb">Dúvidas frequentes</p><h2 class="hd__t">Tudo o que você quer saber.</h2></div></header>
   <div class="faq__list" data-reveal-stagger>
     <details class="qa" open><summary>Como eu sei qual procedimento é ideal pra mim?</summary><p>Eu faço uma avaliação e indico só o que faz sentido pro seu rosto.</p></details>
     <details class="qa"><summary>Dói?</summary><p>Design, henna, brow lamination e lash lifting não doem. Na micropigmentação eu uso anestésico.</p></details>
@@ -454,6 +454,7 @@
       <figure><img width="366" height="311" decoding="async" src="assets/img/alunas/turma-8.jpg" alt="Gislleny com o certificado, ao lado da Thainá" loading="lazy"></figure>
     </div>
     </div>
+        <div class="alumni__revs-head"><div class="hd" data-reveal><p class="eb">Na cadeira e na aula</p><h2 class="hd__t">Boas palavras. Pequenos detalhes.</h2><p class="hd__s">Mensagens que clientes e alunas enviaram à Thainá.</p></div></div>
         <div class="revs" aria-label="Depoimentos de clientes e alunas">
       <div class="revs__track">
         <div class="revs__set">
@@ -534,17 +535,21 @@
 <div class="mrule" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.9 6.6 4.9 10.6 12 12-7.1 1.4-11.1 5.4-12 12-.9-6.6-4.9-10.6-12-12C7.100 10.600 11.100 6.600 12 0z"/></svg></div><section class="visit" id="localizacao">
   <h2 class="sr-only">Como chegar ao studio</h2>
   <div class="visit__place" data-reveal>
-    <p class="tag">Venha me visitar</p>
+    <p class="eb">O studio</p>
+    <h2 class="hd__t">Um lugar em Carpina.</h2>
     <address><b>Studio Thainá Cavalcanti</b><br>Rua Tiradentes, 110, Galeria Gomes Santos, sala 05, térreo<br>São Sebastião, Carpina-PE</address>
+    <p class="visit__open">Atendimento somente com horário marcado.</p>
         <div class="visit__map">
       <iframe title="Mapa: Rua Tiradentes, 110, Carpina-PE" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
         src="https://maps.google.com/maps?q=Rua%20Tiradentes%2C%20110%2C%20S%C3%A3o%20Sebasti%C3%A3o%2C%20Carpina%20-%20PE&amp;z=17&amp;output=embed"></iframe>
     </div>
-    <a class="pill pill--line" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Tiradentes+110+Galeria+Gomes+Santos+Carpina+PE" target="_blank" rel="noopener">Abrir no mapa</a>
+    <a class="pill pill--line" href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Tiradentes+110+Galeria+Gomes+Santos+Carpina+PE" target="_blank" rel="noopener">Como chegar</a>
   </div>
 </section>
 
 </main>
+
+<section class="endcta" aria-labelledby="endH"><div class="endcta__in" data-reveal><div><p class="eb">A partir daqui</p><h2 class="hd__t" id="endH">Reserve um tempo para você.</h2><p class="hd__s">Escolha o serviço e diga quando é melhor para você.</p></div><a class="pill pill--dark pill--lg" href="https://wa.me/5581992901559?text=Oi%20Thain%C3%A1%2C%20quero%20agendar%20um%20hor%C3%A1rio" target="_blank" rel="noopener">Agendar horário</a></div></section>
 
 <footer class="foot">
   <div class="foot__top">
@@ -552,12 +557,8 @@
       <p class="foot__brand"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c.6 6.6 3.9 10.8 12 12-8.1 1.2-11.4 5.4-12 12-.6-6.6-3.9-10.8-12-12 8.1-1.2 11.4-5.4 12-12Z"/></svg>Thainá Cavalcanti</p>
       <p class="foot__about">Studio de sobrancelhas e cursos em Carpina-PE.</p>
     </div>
-    <nav class="foot__links" aria-label="Rodapé">
-      <a href="#servicos">Serviços</a><a href="#cursos">Cursos</a><a href="#resultados">Resultados</a><a href="#duvidas">Dúvidas</a>
-    </nav>
-    <div class="foot__social">
-      <a class="circle circle--line" href="https://instagram.com/thainacavalcanti_sobrancelhas" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
-    </div>
+    <nav class="foot__col" aria-label="Explorar"><h3>Explorar</h3><a href="#servicos">Serviços</a><a href="#simulador">Mapa do rosto</a><a href="#resultados">Resultados</a><a href="#cursos">Cursos</a><a href="#duvidas">Dúvidas</a></nav>
+    <nav class="foot__col" aria-label="Sua visita"><h3>Sua visita</h3><a href="https://wa.me/5581992901559?text=Oi%20Thain%C3%A1%2C%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o" target="_blank" rel="noopener">Agendar horário</a><a href="#localizacao">Como chegar</a><a href="https://instagram.com/thainacavalcanti_sobrancelhas" target="_blank" rel="noopener">Instagram</a><a href="privacidade/">Privacidade</a></nav>
   </div>
   <div class="foot__bottom">
     <p>Rua Tiradentes, 110 · Galeria Gomes Santos, sala 05 · Carpina-PE</p>

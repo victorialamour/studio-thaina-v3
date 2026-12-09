@@ -1260,3 +1260,47 @@ p{max-width:68ch}
 .pill--line,.sim__alt,.link{opacity:.9}
 @media (prefers-contrast:more){:root{--muted:#3F443A}.mrule::before,.mrule::after{opacity:.8}}
 @media (prefers-reduced-motion:reduce){.progress{display:none}.pill:active,button:active{transform:none}}
+
+/* v5 · estilo de títulos: rótulo pequeno + título curto em negrito + apoio cinza */
+:root{--hd-ink:#14120F;--hd-sub:#5E5A53}
+.hd{display:grid;justify-items:center;text-align:center;gap:.9rem;margin:0 auto clamp(2.5rem,5vw,4rem);max-width:46rem}
+.eb{font:700 .8125rem/1 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--hd-ink);margin:0}
+.hd__t{font:800 clamp(2.4rem,5.6vw,4.25rem)/1.02 "Plus Jakarta Sans",system-ui,sans-serif;letter-spacing:-.04em;color:var(--hd-ink);text-wrap:balance;margin:0}
+.hd__s{font-size:1.0625rem;line-height:1.6;color:var(--hd-sub);max-width:52ch;margin:0}
+.hd--left{justify-items:start;text-align:left;margin-inline:0}
+.sim__txt .eb{margin-bottom:-.2rem}
+.sim__txt .hd__t{font-size:clamp(2.2rem,4.4vw,3.4rem)}
+.faq__head{display:block}
+/* barra de confiança */
+.trust{padding:clamp(1.5rem,3vw,2.5rem) var(--pad,1.2rem) 0}
+.trust ul{list-style:none;margin:0 auto;padding:.9rem 1.6rem;max-width:960px;display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:#fff;border-radius:999px;box-shadow:0 12px 40px -18px rgba(20,18,15,.28)}
+.trust li{display:flex;align-items:center;gap:.8rem;padding:.4rem 1.1rem}
+.trust li+li{border-left:1px solid var(--line)}
+.trust i{flex:none;display:grid;place-items:center;width:34px;height:34px;border:1.5px solid var(--hd-ink);border-radius:50%;font:700 .75rem "Plus Jakarta Sans",sans-serif;font-style:normal;color:var(--hd-ink)}
+.trust b{display:block;font-size:.95rem;color:var(--hd-ink);line-height:1.25}
+.trust small{display:block;font-size:.8125rem;color:var(--hd-sub);line-height:1.3}
+@media (max-width:780px){.trust ul{grid-template-columns:1fr;border-radius:28px;padding:.6rem 1.2rem}.trust li+li{border-left:0;border-top:1px solid var(--line)}.trust li{padding:.8rem .2rem}}
+/* depoimentos: cartões brancos arredondados */
+.rev{background:#fff;border-radius:24px;border:0}
+.rev blockquote p{color:var(--hd-ink)}
+.alumni__revs-head{padding:clamp(3rem,6vw,5rem) var(--pad,1.2rem) 0}
+/* localização */
+.visit__place .eb{margin-bottom:.2rem}
+.visit__place .hd__t{font-size:clamp(2rem,4vw,3rem)}
+.visit__open{font-weight:600;color:var(--hd-ink)}
+/* chamada final */
+.endcta{background:#E8E5DD;padding:clamp(3.5rem,8vw,6rem) var(--pad,1.2rem)}
+.endcta__in{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2rem}
+.endcta__in>div{display:grid;gap:.9rem;max-width:36rem}
+/* rodapé escuro em colunas */
+.foot{background:#0F0E0C;color:#EDE9E1;margin-top:0;border-top:0}
+.foot a{color:#EDE9E1;text-decoration:none}
+.foot a:hover{text-decoration:underline;text-underline-offset:4px}
+.foot__top{display:grid;grid-template-columns:2fr 1fr 1fr;gap:2.5rem;max-width:1100px;margin:0 auto;padding:clamp(3rem,6vw,5rem) 0 2.5rem;align-items:start}
+.foot__brand{font:800 1.6rem "Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;display:flex;gap:.6rem;align-items:center}
+.foot__brand svg{width:20px;height:20px}
+.foot__about{margin-top:.8rem;color:#B9B4AA;max-width:30ch}
+.foot__col{display:grid;gap:.7rem;align-content:start}
+.foot__col h3{font:700 .8125rem "Plus Jakarta Sans",sans-serif;letter-spacing:.16em;text-transform:uppercase;margin:0 0 .4rem;color:#fff}
+.foot__bottom{max-width:1100px;margin:0 auto;padding:1.4rem 0 1.8rem;border-top:1px solid #2A2824;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;color:#B9B4AA;font-size:.875rem}
+@media (max-width:780px){.foot__top{grid-template-columns:1fr 1fr}.foot__top>div:first-child{grid-column:1/-1}}
