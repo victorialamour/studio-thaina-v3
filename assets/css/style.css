@@ -1227,3 +1227,14 @@ section{scroll-margin-top:4rem}
 .cx__more button i{font-style:normal;transition:rotate .3s}
 .cx__more button[aria-expanded="true"] i{rotate:180deg}
 .cx__prog[data-collapsed="1"]{display:none}
+
+.sim__lead{font-size:var(--t-lead,1.25rem);line-height:1.5;color:var(--ink);max-width:36ch}
+.sim__why{list-style:none;padding:0;margin:.3rem 0 0;display:grid;gap:1.1rem;max-width:46ch}
+.sim__why li{display:grid;gap:.15rem;padding-left:1.6rem;position:relative}
+.sim__why li::before{content:"";position:absolute;left:0;top:.55em;width:.7rem;height:1px;background:var(--rose-deep,#9A5457);box-shadow:0 0 0 0 transparent}
+.sim__why b{color:var(--ink);font-weight:600}
+.sim__why span{color:var(--muted)}
+.sim__aviso{padding:1rem 1.2rem;border-left:2px solid var(--rose-deep,#9A5457);background:rgba(154,84,87,.07);font-size:.95rem;line-height:1.6;max-width:46ch}
+.sim__aviso b{color:var(--ink)}
+.sim__priv{font-size:.95rem;color:var(--muted)}
+.sim__steps li{padding-block:.6rem}
