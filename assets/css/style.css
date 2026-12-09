@@ -1238,3 +1238,25 @@ section{scroll-margin-top:4rem}
 .sim__aviso b{color:var(--ink)}
 .sim__priv{font-size:.95rem;color:var(--muted)}
 .sim__steps li{padding-block:.6rem}
+
+/* neurodesign: menos esforço para o cérebro, foco no que importa */
+/* 1. alvos de toque confortáveis */
+.pill,.cx__btn,.price__cta,.cx__tabs button,.price__tabs button,.qa summary,.quiz button,.sim__pick{min-height:48px}
+nav a,.foot__links a{padding-block:.35rem}
+/* 2. leitura: linhas curtas, sem texto solto em órfãs */
+p,li{text-wrap:pretty}
+p{max-width:68ch}
+/* 3. feedback imediato ao toque: o cérebro espera resposta em ~100 ms */
+.pill,.cx__btn,.price__cta,button{transition:transform .12s ease,background-color .2s,color .2s,box-shadow .2s}
+.pill:active,.cx__btn:active,.price__cta:active,button:not(:disabled):active{transform:scale(.97)}
+/* 4. foco sempre visível, em todo elemento interativo */
+:where(a,button,summary,input,select,textarea,[tabindex]):focus-visible{outline:2px solid var(--rose-deep,#9A5457);outline-offset:3px}
+/* 5. movimento contínuo só quando a pessoa pede: a faixa rolante pausa ao passar o mouse/foco */
+.skew:hover .skew__track,.skew:focus-within .skew__track{animation-play-state:paused}
+/* 6. orientação: barra fina de progresso de leitura */
+.progress{position:fixed;inset:0 0 auto 0;height:3px;z-index:90;pointer-events:none;background:transparent}
+.progress i{display:block;height:100%;background:var(--rose-deep,#9A5457);transform-origin:left;scale:0 1}
+/* 7. uma ação principal por vista: botões secundários ficam mais discretos */
+.pill--line,.sim__alt,.link{opacity:.9}
+@media (prefers-contrast:more){:root{--muted:#3F443A}.mrule::before,.mrule::after{opacity:.8}}
+@media (prefers-reduced-motion:reduce){.progress{display:none}.pill:active,button:active{transform:none}}
