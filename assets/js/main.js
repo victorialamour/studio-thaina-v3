@@ -566,10 +566,10 @@ initHours();
 
 
 /* quiz flutuante: aparece depois da seção de serviços */
-;(function(){const p=document.querySelector('.phone'),chip=document.getElementById('quizChip'),sv=document.getElementById('servicos');if(!p||!chip||!sv)return;
+;(function(){const p=document.querySelector('.phone'),chip=document.getElementById('quizChip'),sv=document.getElementById('inicio');if(!p||!chip||!sv)return;
 const x=p.querySelector('.phone__x');let closed=false,past=false;
 const render=()=>{p.classList.toggle('is-in',past&&!closed);p.classList.toggle('is-closed',closed);chip.classList.toggle('is-on',past&&closed)};
-const check=()=>{const b=sv.getBoundingClientRect().bottom;const n=b<innerHeight*.55&&b>-innerHeight*.95;if(n!==past){past=n;render()}};
+const check=()=>{const b=sv.getBoundingClientRect().bottom;const n=b<innerHeight*.15&&b>-innerHeight*1.35;if(n!==past){past=n;render()}};
 addEventListener('scroll',check,{passive:true});addEventListener('resize',check);check();
 x.addEventListener('click',()=>{closed=true;render();chip.focus()});
 chip.addEventListener('click',()=>{closed=false;render();x.focus()});
