@@ -563,13 +563,14 @@ initHours();
   }));
 })();
 
-/* quiz: o celular sobe quando a seção aparece */
-;(function(){const p=document.querySelector('.phone');if(!p)return;
-if(!('IntersectionObserver' in window)){p.classList.add('is-in');return}
-new IntersectionObserver((es,io)=>{if(es[0].isIntersecting){p.classList.add('is-in');io.disconnect()}},{threshold:.25}).observe(p)})();
 
-/* quiz: fechar e reabrir o celular */
-;(function(){const p=document.querySelector('.phone'),r=document.getElementById('quizReopen');if(!p||!r)return;
-const x=p.querySelector('.phone__x');
-x.addEventListener('click',()=>{p.classList.add('is-closed');r.classList.add('is-on');r.focus()});
-r.addEventListener('click',()=>{p.classList.remove('is-closed');r.classList.remove('is-on');x.focus()})})();
+
+/* quiz flutuante: aparece depois da seção de serviços */
+;(function(){const p=document.querySelector('.phone'),chip=document.getElementById('quizChip'),sv=document.getElementById('servicos');if(!p||!chip||!sv)return;
+const x=p.querySelector('.phone__x');let closed=false,past=false;
+const render=()=>{p.classList.toggle('is-in',past&&!closed);p.classList.toggle('is-closed',closed);chip.classList.toggle('is-on',past&&closed)};
+const check=()=>{const b=sv.getBoundingClientRect().bottom;const n=b<innerHeight*.55;if(n!==past){past=n;render()}};
+addEventListener('scroll',check,{passive:true});addEventListener('resize',check);check();
+x.addEventListener('click',()=>{closed=true;render();chip.focus()});
+chip.addEventListener('click',()=>{closed=false;render();x.focus()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&p.classList.contains('is-in')){closed=true;render()}})})();
