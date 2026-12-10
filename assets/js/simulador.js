@@ -4,7 +4,7 @@
   const root = document.getElementById('simulador'); if (!root) return;
   const $ = s => root.querySelector(s);
   const file = $('#simFile'), canvas = $('#simCanvas'), status = $('#simStatus'), stage = $('#simStage'),
-        result = $('#simResult'), save = $('#simSave'), cta = $('#simCta'), reads = $('#simReads'), steps = [...root.querySelectorAll('#simSteps li')];
+        result = $('#simResult'), save = $('#simSave'), cta = $('#simCta'), steps = [...root.querySelectorAll('#simSteps li')];
   const track = (n, x) => window.studioTrack && window.studioTrack(n, x);
   const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -54,7 +54,7 @@
       const u = Math.max(.6, fw / 230);
       stage.classList.remove('is-run');
       drawDots(c2, o, u);
-      await sleep(260); mark(2, 'run'); drawThirds(c2, o, u); mark(2, 'ok');
+      await sleep(260); mark(2, 'run'); mark(2, 'ok');
       await sleep(260); mark(3, 'run'); show(o); mark(3, 'ok');
       await sleep(260); mark(4, 'run'); drawBrows(c2, o, u); mark(4, 'ok');
       stage.classList.add('is-done'); say('');
@@ -122,13 +122,7 @@
   const f = n => Math.round(n), c1 = n => n.toFixed(2).replace('.', ',');
   const pos = (v, a, b) => Math.max(2, Math.min(98, (v - a) / (b - a) * 100));
   function show (o) {
-    const [a, b, c] = o.thirds;
-    reads.innerHTML =
-      '<li><b>Terços do rosto</b><div class="bar3" role="img" aria-label="Superior ' + f(a) + '%, médio ' + f(b) + '%, inferior ' + f(c) + '%"><i style="flex:' + a + '"><em>' + f(a) + '%</em></i><i style="flex:' + b + '"><em>' + f(b) + '%</em></i><i style="flex:' + c + '"><em>' + f(c) + '%</em></i></div><span>Superior, médio e inferior, medidos nesta foto.</span><span class="sim__fact">Na teoria clássica de proporção os três terços seriam iguais. Quase ninguém é assim, e isso faz parte do que torna cada rosto único.</span></li>' +
-      '<li><b>Distância entre os olhos</b><div class="scale"><i style="left:' + pos(o.eyes, .6, 1.6) + '%"></i></div><span>' + c1(o.eyes) + ' vez a largura de um olho.</span><span class="sim__fact">Uma referência muito citada é que entre os olhos caiba cerca de um olho. Variar disso é comum e normal.</span></li>' +
-      '<li><b>Proporção do rosto</b><div class="scale"><i style="left:' + pos(o.shape, .6, 1) + '%"></i></div><span>Largura sobre altura: ' + c1(o.shape) + '.</span><span class="sim__fact">É só uma medida de proporção. Ela não define um "tipo" de rosto.</span></li>' +
-      '<li><b>Início, arco e fim</b><span>Os três pontos de referência que aparecem em cada sobrancelha na imagem.</span><span class="sim__fact">Esses pontos são usados como ponto de partida em qualquer rosto. Onde o desenho fica de verdade depende da avaliação.</span></li>';
-    cta.href = 'https://wa.me/5581992901559?text=' + encodeURIComponent('Oi Thainá, fiz o mapa do rosto no site (terços ' + f(a) + '/' + f(b) + '/' + f(c) + ') e quero agendar uma avaliação de verdade.');
+    cta.href = 'https://wa.me/5581992901559?text=' + encodeURIComponent('Oi Thainá, fiz o mapa do rosto no site e quero agendar uma avaliação de verdade.');
     result.hidden = false; save.hidden = false;
   }
 

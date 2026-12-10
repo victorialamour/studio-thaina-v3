@@ -1381,3 +1381,10 @@ body:has(.phone.is-in) #wa{opacity:0!important;pointer-events:none!important;vis
 .phone .wa__bar{padding-top:32px}
 .phone__x{width:40px;height:40px;top:-12px;right:-8px}
 .phone .wa__tools svg:nth-child(-n+2){display:none}
+
+/* apresentação: texto longo recolhido */
+.studio__more summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:.5rem;min-height:48px;color:var(--rose-deep);font-weight:600}
+.studio__more summary::-webkit-details-marker{display:none}
+.studio__more summary::after{content:"+";font-size:1.2rem;line-height:1}
+.studio__more[open] summary{display:none}
+.studio__more p{margin-top:.8rem}

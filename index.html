@@ -159,9 +159,10 @@
       
       <h2 class="studio__title" data-reveal>Prazer, sou <em>Thainá Cavalcanti.</em></h2>
       <p class="studio__lead" data-reveal>Sou designer de sobrancelhas e micropigmentadora, apaixonada por realçar a beleza através de técnicas que respeitam a individualidade de cada mulher.</p>
-      <p class="studio__text" data-reveal>Meu trabalho vai além de desenhar sobrancelhas. Acredito que cada rosto tem sua própria identidade e que a beleza está justamente em valorizar aquilo que torna cada mulher única.</p>
-      <p class="studio__text" data-reveal>Por isso, cada atendimento começa com uma avaliação cuidadosa. Observo seus traços, sua expressão, suas características e sua rotina para indicar o procedimento que realmente faz sentido para você.</p>
-      <p class="studio__text" data-reveal>No meu studio, em Carpina, você encontra um espaço dedicado ao cuidado, à beleza e à autoestima. Também é aqui que compartilho meus conhecimentos e formo novas profissionais, levando adiante aquilo em que acredito.</p>
+      <details class="studio__more" data-reveal><summary>Continuar lendo</summary><p class="studio__text">Meu trabalho vai além de desenhar sobrancelhas. Acredito que cada rosto tem sua própria identidade e que a beleza está justamente em valorizar aquilo que torna cada mulher única.</p>
+      <p class="studio__text">Por isso, cada atendimento começa com uma avaliação cuidadosa. Observo seus traços, sua expressão, suas características e sua rotina para indicar o procedimento que realmente faz sentido para você.</p>
+      <p class="studio__text">No meu studio, em Carpina, você encontra um espaço dedicado ao cuidado, à beleza e à autoestima. Também é aqui que compartilho meus conhecimentos e formo novas profissionais, levando adiante aquilo em que acredito.</p>
+      </details>
       <p class="studio__close" data-reveal>Mais do que transformar olhares, meu propósito é valorizar identidades.</p>
       <p class="studio__sign" data-reveal>Thainá Cavalcanti</p>
     </div>
@@ -267,11 +268,11 @@
 <div class="mrule" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.9 6.6 4.9 10.6 12 12-7.1 1.4-11.1 5.4-12 12-.9-6.6-4.9-10.6-12-12C7.100 10.600 11.100 6.600 12 0z"/></svg></div><section class="sim" id="simulador" aria-labelledby="simH">
   <div class="sim__in">
     <div class="sim__txt" data-reveal>
-      <p class="eb">Terços. Proporção. Referências.</p>
+      <p class="eb">Selfie. Mapa. Avaliação.</p>
       <h2 class="hd__t" id="simH">Antes da cadeira, entenda o seu rosto.</h2>
-      <p class="sim__lead">Uma sobrancelha bonita nasce das proporções de quem vai usá-la. Este mapa digital lê a sua selfie e mostra, em segundos, como o seu rosto se divide.</p>
+      <p class="sim__lead">Uma sobrancelha bonita nasce do rosto de quem vai usá-la. Envie uma selfie, veja os pontos de referência marcados nela e, se quiser, mande para a Thainá preparar a sua avaliação.</p>
       <ul class="sim__why">
-        <li><b>Conheça as suas proporções</b><span>Terços do rosto, distância entre os olhos e formato, em medidas fáceis de entender.</span></li>
+        <li><b>Veja o seu rosto mapeado</b><span>Linhas e pontos de referência desenhados sobre a sua própria foto.</span></li>
         <li><b>Veja os pontos de referência</b><span>Onde a sobrancelha começa, faz o arco e termina, a partir do seu nariz e do seu olhar.</span></li>
         <li><b>Chegue mais segura à avaliação</b><span>Você já sabe o que perguntar e entende melhor o que a Thainá vai explicar.</span></li>
       </ul>
@@ -279,8 +280,8 @@
       <p class="sim__priv">Envie uma selfie de frente, com boa luz e o cabelo fora do rosto. A leitura acontece no seu celular: a foto não é enviada nem guardada.</p>
       <ol class="sim__steps" id="simSteps">
         <li><b>Encontra o rosto</b></li>
-        <li><b>Divide em terços</b></li>
-        <li><b>Mede as proporções</b></li>
+        <li><b>Traça as linhas de referência</b></li>
+        <li><b>Localiza olhos e nariz</b></li>
         <li><b>Marca referências da sobrancelha</b></li>
       </ol>
       <div class="sim__btns"><label class="pill pill--dark pill--lg sim__pick">Enviar minha selfie<input id="simFile" type="file" accept="image/*" capture="user"></label></div>
@@ -301,9 +302,8 @@
       <button type="button" class="sim__save" id="simSave" hidden>Salvar imagem</button>
     </div>
     <div class="sim__result" id="simResult" hidden>
-      <h3>O que o mapa mediu</h3>
-      <ul id="simReads"></ul>
-      <p class="sim__note">São só medidas e pontos de referência tirados da foto. Não são uma indicação de procedimento nem o desenho final. Quem define o desenho e o procedimento é a Thainá, na avaliação presencial, com você.</p>
+      <h3>Seu mapa está pronto</h3>
+      <p class="sim__note">São só pontos de referência tirados da foto. Não são uma indicação de procedimento nem o desenho final. Quem define o desenho e o procedimento é a Thainá, na avaliação presencial, com você.</p>
       <div class="sim__send">
         <label class="sim__ok"><input type="checkbox" id="simOk"><span>Sei que a foto do meu rosto é um dado pessoal e autorizo a Thainá Cavalcanti a receber esta imagem pelo WhatsApp, só para preparar a minha avaliação. Posso pedir que ela seja apagada a qualquer momento, falando com a Thainá. Veja a <a href="privacidade/" target="_blank" rel="noopener">Política de Privacidade</a>.</span></label>
         <button type="button" class="pill pill--dark pill--lg" id="simSend" disabled>Enviar meu mapa para a Thainá</button>
