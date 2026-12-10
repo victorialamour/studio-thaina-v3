@@ -1374,3 +1374,9 @@ main>.quiz{background-color:#FBF3EE;background-image:url("data:image/svg+xml;utf
 .quiz-chip.is-on{display:inline-flex;align-items:center;gap:.5rem}
 @media (prefers-reduced-motion:reduce){.phone{translate:none;scale:1;rotate:none;transition:none}}
 body:has(.phone.is-in) #wa{opacity:0!important;pointer-events:none!important;visibility:hidden}
+/* quiz flutuante: versão compacta */
+.phone{width:min(268px,calc(100vw - 24px));padding:8px;border-radius:38px}
+.phone::before{top:14px;width:64px;height:17px}
+.phone .wchat{height:min(430px,calc(100dvh - 64px));border-radius:30px;font-size:12.5px}
+.phone .wa__bar{padding-top:32px}
+.phone__x{width:40px;height:40px;top:-12px;right:-8px}
