@@ -1388,3 +1388,5 @@ body:has(.phone.is-in) #wa{opacity:0!important;pointer-events:none!important;vis
 .studio__more summary::after{content:"+";font-size:1.2rem;line-height:1}
 .studio__more[open] summary{display:none}
 .studio__more p{margin-top:.8rem}
+/* apresentação: foto mais baixa no celular/tablet */
+@media (max-width:900px){.studio__pic{aspect-ratio:16/10;max-height:300px}.studio__pics{margin-bottom:24px}.studio__owner{width:26%;max-width:110px;bottom:-24px}}
