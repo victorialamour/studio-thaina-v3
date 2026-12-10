@@ -562,3 +562,8 @@ initHours();
     const pt = document.querySelector('.price__tabs [data-plan="' + n + '"]'); if (pt) pt.click();
   }));
 })();
+
+/* quiz: o celular sobe quando a seção aparece */
+;(function(){const p=document.querySelector('.phone');if(!p)return;
+if(!('IntersectionObserver' in window)){p.classList.add('is-in');return}
+new IntersectionObserver((es,io)=>{if(es[0].isIntersecting){p.classList.add('is-in');io.disconnect()}},{threshold:.25}).observe(p)})();
