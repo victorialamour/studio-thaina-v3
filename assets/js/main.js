@@ -567,3 +567,9 @@ initHours();
 ;(function(){const p=document.querySelector('.phone');if(!p)return;
 if(!('IntersectionObserver' in window)){p.classList.add('is-in');return}
 new IntersectionObserver((es,io)=>{if(es[0].isIntersecting){p.classList.add('is-in');io.disconnect()}},{threshold:.25}).observe(p)})();
+
+/* quiz: fechar e reabrir o celular */
+;(function(){const p=document.querySelector('.phone'),r=document.getElementById('quizReopen');if(!p||!r)return;
+const x=p.querySelector('.phone__x');
+x.addEventListener('click',()=>{p.classList.add('is-closed');r.classList.add('is-on');r.focus()});
+r.addEventListener('click',()=>{p.classList.remove('is-closed');r.classList.remove('is-on');x.focus()})})();

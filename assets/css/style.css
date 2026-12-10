@@ -1349,3 +1349,15 @@ main>.quiz{background-color:#FBF3EE;background-image:url("data:image/svg+xml;utf
 .phone .wa__bar{padding-top:40px}
 .phone .wa__feed{flex:1;overflow-y:auto;scrollbar-width:none}.phone .wa__feed::-webkit-scrollbar{display:none}
 @media (prefers-reduced-motion:reduce){.phone{opacity:1;translate:none;rotate:none;transition:none}}
+
+/* quiz v7: celular solto, pop-up por cima da seção */
+.phone{margin-block:-70px;filter:drop-shadow(0 50px 40px rgba(74,48,48,.28));box-shadow:0 0 0 2px #2B3134,inset 0 0 0 1px #3A4146;
+  translate:0 70px;scale:.86;rotate:3deg;transform-origin:50% 100%;
+  transition:opacity .5s ease,translate .8s cubic-bezier(.34,1.45,.5,1),scale .8s cubic-bezier(.34,1.45,.5,1),rotate .8s cubic-bezier(.34,1.45,.5,1)}
+.phone.is-in{scale:1;rotate:0deg}
+.phone.is-closed{opacity:0;translate:0 40px;scale:.9;pointer-events:none;visibility:hidden;transition:opacity .35s,translate .35s,scale .35s,visibility 0s .35s}
+.phone__x{position:absolute;top:-10px;right:-10px;z-index:4;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:var(--ink);cursor:pointer;box-shadow:0 6px 16px -4px rgba(0,0,0,.35);display:grid;place-items:center}
+.phone__x svg{width:18px;height:18px}.phone__x:hover{background:var(--rose-light)}
+.quiz__reopen{display:none;margin-top:.4rem}.quiz__reopen.is-on{display:inline-flex}
+@media (max-width:859px){.phone{margin-block:0}}
+@media (prefers-reduced-motion:reduce){.phone{translate:none;scale:1;rotate:none}}
