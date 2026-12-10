@@ -1380,3 +1380,4 @@ body:has(.phone.is-in) #wa{opacity:0!important;pointer-events:none!important;vis
 .phone .wchat{height:min(430px,calc(100dvh - 64px));border-radius:30px;font-size:12.5px}
 .phone .wa__bar{padding-top:32px}
 .phone__x{width:40px;height:40px;top:-12px;right:-8px}
+.phone .wa__tools svg:nth-child(-n+2){display:none}
