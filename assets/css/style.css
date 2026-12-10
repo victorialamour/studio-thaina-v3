@@ -1390,3 +1390,8 @@ body:has(.phone.is-in) #wa{opacity:0!important;pointer-events:none!important;vis
 .studio__more p{margin-top:.8rem}
 /* apresentação: foto mais baixa no celular/tablet */
 @media (max-width:900px){.studio__pic{aspect-ratio:16/10;max-height:300px}.studio__pics{margin-bottom:24px}.studio__owner{width:26%;max-width:110px;bottom:-24px}}
+/* quiz flutuante: tamanho intermediário (proporção de celular) */
+.phone{width:min(300px,calc(100vw - 24px));padding:9px;border-radius:42px}
+.phone::before{top:16px;width:72px;height:19px}
+.phone .wchat{height:min(520px,calc(100dvh - 64px));border-radius:33px;font-size:13.5px}
+.phone .wa__bar{padding-top:36px}
