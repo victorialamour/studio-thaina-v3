@@ -63,5 +63,5 @@
     if (!lido()) abrir(); else if (!d.open) chip.classList.add('is-on');
   };
   addEventListener('scroll', ver, { passive: true });
-  ver();
+  if (previa) abrir(); else ver();
 })();
