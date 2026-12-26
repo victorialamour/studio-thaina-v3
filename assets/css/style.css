@@ -1395,3 +1395,17 @@ body:has(.phone.is-in) #wa{opacity:0!important;pointer-events:none!important;vis
 .phone::before{top:16px;width:72px;height:19px}
 .phone .wchat{height:min(520px,calc(100dvh - 64px));border-radius:33px;font-size:13.5px}
 .phone .wa__bar{padding-top:36px}
+
+/* chamada final: opção 3, retrato em arco */
+.endcta--mapa{background:#F3E8DC}
+.endmap{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+.endmap__arco{margin:0;width:100%;max-width:380px;justify-self:center;aspect-ratio:4/5;border-radius:999px 999px 18px 18px;overflow:hidden;background:#D8AE84;border:7px solid var(--paper,#FFFCF8)}
+.endmap__arco img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.endmap__txt{display:grid;gap:1rem;justify-items:start}
+.endmap__txt .hd__t em{font-style:italic;color:var(--rose-deep)}
+.pill.endmap__btn{background:var(--rose-deep);color:#fff;gap:1rem;padding:6px 6px 6px 1.6rem}
+.pill.endmap__btn:hover{background:var(--ink)}
+.endmap__btn span{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.18);display:grid;place-items:center}
+.endmap__btn svg{width:18px;height:18px}
+@media (max-width:759px){.endmap{grid-template-columns:minmax(0,1fr)}.endmap__arco{max-width:280px}.endmap__txt{justify-items:center;text-align:center}}
+.pill.endmap__btn{border-radius:99px}
