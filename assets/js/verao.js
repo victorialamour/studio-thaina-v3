@@ -10,7 +10,6 @@
   document.documentElement.classList.add('verao');
 
   const zap = s => 'https://wa.me/5581992901559?text=' + encodeURIComponent('Oi Thainá, vi a promoção de verão no site e quero agendar ' + s + ' com o spa labial de presente. Está livre?');
-  const REDUZ = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   document.head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Sacramento&family=Cormorant+Garamond:ital,wght@1,500&family=Jost:wght@300;400&display=swap">');
   document.body.insertAdjacentHTML('beforeend', `
@@ -37,6 +36,10 @@
 <button type="button" class="vr__chip" id="vrChip">presente de verão</button>`);
 
   const d = document.getElementById('vrPromo'), chip = document.getElementById('vrChip'), v = d.querySelector('video');
+  // iOS: muted tem de ser propriedade; em modo de pouca energia o play só passa depois de um toque
+  v.muted = true;
+  const tocar = () => v.play().catch(() => {});
+  ['touchend', 'click'].forEach(e => d.addEventListener(e, () => { if (d.open && v.paused) tocar(); }));
   const VISTO = 'vrVisto';
   const lido = () => { try { return sessionStorage.getItem(VISTO); } catch (e) { return null; } };
   const marcar = () => { try { sessionStorage.setItem(VISTO, '1'); } catch (e) {} };
@@ -45,7 +48,7 @@
     if (d.open) return;
     if (!v.src) v.src = 'assets/video/verao-mar.mp4';
     ajustar(); d.showModal(); chip.classList.remove('is-on'); marcar();
-    if (!REDUZ) v.play().catch(() => {});
+    tocar();
     window.studioTrack && window.studioTrack('promo-verao', 'abrir');
   };
   const ajustar = () => d.style.setProperty('--z', Math.min(1, (innerWidth - 24) / 390, (innerHeight - 24) / 780));
