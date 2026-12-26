@@ -12,31 +12,26 @@
   const zap = s => 'https://wa.me/5581992901559?text=' + encodeURIComponent('Oi Thainá, vi a promoção de verão no site e quero agendar ' + s + ' com o spa labial de presente. Está livre?');
   const REDUZ = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  document.head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Sacramento&family=Cormorant+Garamond:ital,wght@1,500&family=Jost:wght@300;400&display=swap">');
   document.body.insertAdjacentHTML('beforeend', `
 <dialog class="vr" id="vrPromo" aria-labelledby="vrT">
-  <div class="vr__card">
-    <button type="button" class="vr__x" aria-label="Fechar promoção"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-    <div class="vr__ceu">
-      <video muted loop playsinline preload="none" poster="assets/img/verao/mar.jpg" aria-hidden="true"></video>
-      <p class="vr__script" aria-hidden="true">é verão</p>
-      <figure class="vr__pol vr__pol--a"><img src="assets/img/verao/brow-lamination.webp" width="600" height="312" alt="Sobrancelhas depois do brow lamination"><figcaption>brow lamination</figcaption></figure>
-      <figure class="vr__pol vr__pol--b"><img src="assets/img/verao/lash-lifting.webp" width="341" height="340" alt="Cílios antes e depois do lash lifting"><figcaption>lash lifting</figcaption></figure>
+  <div class="vr__tela" tabindex="-1" autofocus>
+    <video muted loop playsinline preload="none" poster="assets/img/verao/mar.jpg" aria-hidden="true"></video>
+    <button type="button" class="vr__x" aria-label="Fechar promoção"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <p class="vr__verao" aria-hidden="true">verão</p>
+    <div class="vr__vale">
+      <svg class="vr__papel" width="312" height="640" viewBox="0 0 312 640" aria-hidden="true"><mask id="vrM"><rect width="312" height="640" rx="8" fill="#fff"/><circle cx="0" cy="388" r="14" fill="#000"/><circle cx="312" cy="388" r="14" fill="#000"/><circle cx="25" cy="388" r="2.1" fill="#000"/><circle cx="35" cy="388" r="2.1" fill="#000"/><circle cx="45" cy="388" r="2.1" fill="#000"/><circle cx="55" cy="388" r="2.1" fill="#000"/><circle cx="65" cy="388" r="2.1" fill="#000"/><circle cx="75" cy="388" r="2.1" fill="#000"/><circle cx="85" cy="388" r="2.1" fill="#000"/><circle cx="95" cy="388" r="2.1" fill="#000"/><circle cx="105" cy="388" r="2.1" fill="#000"/><circle cx="115" cy="388" r="2.1" fill="#000"/><circle cx="125" cy="388" r="2.1" fill="#000"/><circle cx="135" cy="388" r="2.1" fill="#000"/><circle cx="145" cy="388" r="2.1" fill="#000"/><circle cx="155" cy="388" r="2.1" fill="#000"/><circle cx="165" cy="388" r="2.1" fill="#000"/><circle cx="175" cy="388" r="2.1" fill="#000"/><circle cx="185" cy="388" r="2.1" fill="#000"/><circle cx="195" cy="388" r="2.1" fill="#000"/><circle cx="205" cy="388" r="2.1" fill="#000"/><circle cx="215" cy="388" r="2.1" fill="#000"/><circle cx="225" cy="388" r="2.1" fill="#000"/><circle cx="235" cy="388" r="2.1" fill="#000"/><circle cx="245" cy="388" r="2.1" fill="#000"/><circle cx="255" cy="388" r="2.1" fill="#000"/><circle cx="265" cy="388" r="2.1" fill="#000"/><circle cx="275" cy="388" r="2.1" fill="#000"/><circle cx="285" cy="388" r="2.1" fill="#000"/></mask><g mask="url(#vrM)"><rect width="312" height="640" fill="#FBF7EF"/><rect x="8.5" y="8.5" width="295" height="363" fill="none" stroke="#2B2D2733"/><rect x="8.5" y="404.5" width="295" height="227" fill="none" stroke="#2B2D2733"/></g></svg>
+      <img class="vr__foto" src="assets/img/verao/spa-labial.webp" width="870" height="580" alt="Lábios depois do spa labial" loading="lazy">
+      <h2 id="vrT"><span class="vr__g">você ganhou</span> <span class="vr__s">um spa labial</span></h2>
+      <p class="vr__f">para a boca macia depois de sol e mar</p>
+      <ul class="vr__rows">
+        <li><a data-s="brow" href="${zap('brow lamination')}" target="_blank" rel="noopener"><span>Brow lamination</span><span>R$ 145</span></a></li>
+        <li><a data-s="lash" href="${zap('lash lifting')}" target="_blank" rel="noopener"><span>Lash lifting</span><span>R$ 160</span></a></li>
+      </ul>
+      <a class="vr__btn" data-s="geral" href="${zap('brow lamination ou lash lifting')}" target="_blank" rel="noopener">Resgatar pelo WhatsApp</a>
+      <p class="vr__n">Válido em janeiro · com carinho, Thainá</p>
     </div>
-    <div class="vr__txt">
-      <p class="vr__quando">Só em janeiro</p>
-      <h2 id="vrT">Agendou brow ou lash? O presente é seu.</h2>
-      <div class="vr__gift">
-        <span class="vr__gfoto"><img src="assets/img/verao/spa-labial.webp" width="870" height="580" alt="Lábios depois do spa labial">
-          <svg class="vr__caixa" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="26" width="48" height="32" rx="4" fill="#B4565C"/><rect x="5" y="18" width="54" height="12" rx="4" fill="#C96B70"/><rect x="28" y="18" width="8" height="40" fill="#FFE9A8"/><path d="M32 18C24 2 8 8 18 18zM32 18C40 2 56 8 46 18z" fill="#FFE9A8"/></svg></span>
-        <p><strong>você ganhou</strong><span>um spa labial (R$ 20)</span></p>
-      </div>
-      <p>Pra aproveitar o calor, a praia e o mar sem preocupação.</p>
-      <div class="vr__btns">
-        <a class="vr__btn" data-s="brow" href="${zap('brow lamination')}" target="_blank" rel="noopener"><b>Quero brow lamination</b><span>R$ 145</span></a>
-        <a class="vr__btn" data-s="lash" href="${zap('lash lifting')}" target="_blank" rel="noopener"><b>Quero lash lifting</b><span>R$ 160</span></a>
-      </div>
-      <small>Presente válido para agendamentos feitos em janeiro.</small>
-    </div>
+    <img class="vr__fig vr__fig--b" src="assets/img/verao/estrela.webp" alt="" loading="lazy">
   </div>
 </dialog>
 <button type="button" class="vr__chip" id="vrChip">presente de verão</button>`);
@@ -49,14 +44,16 @@
   const abrir = () => {
     if (d.open) return;
     if (!v.src) v.src = 'assets/video/verao-mar.mp4';
-    d.showModal(); chip.classList.remove('is-on'); marcar();
+    ajustar(); d.showModal(); chip.classList.remove('is-on'); marcar();
     if (!REDUZ) v.play().catch(() => {});
     window.studioTrack && window.studioTrack('promo-verao', 'abrir');
   };
+  const ajustar = () => d.style.setProperty('--z', Math.min(1, (innerWidth - 24) / 390, (innerHeight - 24) / 780));
+  addEventListener('resize', ajustar);
   d.addEventListener('close', () => { v.pause(); chip.classList.toggle('is-on', passou()); });
   d.querySelector('.vr__x').addEventListener('click', () => d.close());
   d.addEventListener('click', e => { if (e.target === d) d.close(); });
-  d.querySelectorAll('.vr__btn').forEach(a => a.addEventListener('click', () => {
+  d.querySelectorAll('[data-s]').forEach(a => a.addEventListener('click', () => {
     window.studioTrack && window.studioTrack('promo-verao', a.dataset.s);
     d.close();
   }));

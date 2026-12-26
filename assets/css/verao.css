@@ -1,57 +1,32 @@
-/* promoção de verão */
+/* promoção de verão: voucher com o mar em vídeo. Desenho em 390x780, reduzido para caber na tela (--z). */
 html.verao #guia,html.verao #quizChip{display:none!important}
-.vr{padding:0;border:0;background:transparent;width:min(900px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);margin:auto;overflow:auto;border-radius:28px;color:#23271F}
-.vr::backdrop{background:rgba(35,39,31,.35) url(../img/verao/fundo-mar.webp) center 45%/cover no-repeat;background-blend-mode:multiply}
-.vr[open]{animation:vr-entra .7s cubic-bezier(.34,1.3,.5,1)}
-@keyframes vr-entra{from{opacity:0;translate:0 40px;scale:.94}}
-.vr__card{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);background:#FBF3E6;border-radius:28px;overflow:hidden}
-.vr__x{position:absolute;top:12px;right:12px;z-index:3;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#23271F;display:grid;place-items:center;cursor:pointer}
-.vr__x svg{width:18px;height:18px}
-.vr__ceu{position:relative;min-height:540px;overflow:hidden;background:#5F86B4}
-.vr__ceu video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.vr__script{position:absolute;right:26px;top:26px;font:400 clamp(2.6rem,5vw,3.8rem)/1 "Yellowtail",cursive;color:#FFF3C4;rotate:-7deg;text-shadow:0 2px 14px rgba(35,39,31,.35)}
-.vr__pol{position:absolute;margin:0;background:#fff;padding:8px 8px 4px;border-radius:4px;box-shadow:0 18px 30px -16px rgba(35,39,31,.6)}
-.vr__pol img{display:block;width:100%;height:auto}
-.vr__pol figcaption{font:400 1.15rem/1.6 "Yellowtail",cursive;text-align:center;color:#626958}
-.vr__pol--a{left:6%;top:20%;width:74%;rotate:-4deg}
-.vr__pol--b{right:6%;bottom:4%;width:48%;rotate:5deg}
-.vr__txt{display:flex;flex-direction:column;justify-content:center;gap:1rem;padding:clamp(1.6rem,4vw,3rem)}
-.vr__quando{margin:0;align-self:flex-start;background:#626958;color:#FBF3E6;border-radius:99px;padding:.35rem .9rem;font:600 .8rem/1.4 "Plus Jakarta Sans",sans-serif}
-.vr__txt h2{margin:0;font:300 clamp(1.9rem,3.4vw,2.7rem)/1.08 "Fraunces",Georgia,serif;letter-spacing:-.02em;text-wrap:balance}
-.vr__txt h2 em{font:400 1.18em/1 "Yellowtail",cursive;color:#B4565C;letter-spacing:0}
-.vr__txt>p:not(.vr__quando){margin:0;color:#4F5548}
-.vr__btns{display:grid;gap:.6rem}
-.vr__btn{display:flex;justify-content:space-between;align-items:center;gap:1rem;min-height:54px;padding:0 1.4rem;border-radius:99px;background:#626958;color:#fff;text-decoration:none;font-size:.95rem}
-.vr__btn+.vr__btn{background:#8A4C50}
+.vr{padding:0;border:0;background:transparent;width:390px;height:780px;max-width:none;max-height:none;margin:auto;overflow:hidden;border-radius:14px;zoom:var(--z,1);color:#2B2D27}
+.vr::backdrop{background:rgba(10,30,46,.66)}
+.vr[open]{animation:vr-entra .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes vr-entra{from{opacity:0;translate:0 34px}}
+.vr *{box-sizing:border-box}
+.vr h2,.vr p,.vr ul{margin:0;padding:0}
+.vr__tela{outline:none;position:relative;width:390px;height:780px;overflow:hidden;background:#5F93B8}
+.vr video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.vr__x{position:absolute;right:8px;top:8px;z-index:4;width:44px;height:44px;border:0;background:transparent;color:#fff;display:grid;place-items:center;cursor:pointer;filter:drop-shadow(0 1px 4px rgba(8,30,48,.5))}
+.vr__x svg{width:22px;height:22px}
+.vr .vr__verao{position:absolute;z-index:1;top:24px;width:100%;text-align:center;font:400 68px/1 "Italiana",serif;color:#fff;text-shadow:0 2px 18px rgba(11,36,56,.35)}
+.vr__vale{position:absolute;z-index:1;left:39px;top:114px;width:312px;height:640px;filter:drop-shadow(0 18px 24px rgba(8,30,48,.34))}
+.vr__papel{position:absolute;inset:0;display:block}
+.vr__foto{position:absolute;left:22px;top:22px;width:268px;height:178px;object-fit:cover}
+.vr h2,.vr .vr__f,.vr__rows,.vr__btn,.vr .vr__n{position:absolute;left:24px;width:264px;text-align:center}
+.vr h2{top:212px;height:112px;font-weight:400}
+.vr__g{display:block;font:400 60px/1.15 "Sacramento",cursive;color:#8A4C50;white-space:nowrap}
+.vr__s{display:block;margin-top:11px;font:400 27px/1.1 "Italiana",serif;letter-spacing:.03em}
+.vr .vr__f{top:332px;font:italic 500 16px/1.3 "Cormorant Garamond",serif}
+.vr__rows{top:412px;list-style:none}
+.vr__rows a{display:flex;justify-content:space-between;align-items:center;height:43px;border-bottom:1px solid #2B2D2733;font:400 14.5px "Jost",sans-serif;color:inherit;text-decoration:none}
+.vr__rows a:hover{color:#8A4C50}
+.vr__btn{top:514px;height:46px;border-radius:3px;background:#8A4C50;color:#fff;font:400 14px/46px "Jost",sans-serif;letter-spacing:.03em;text-decoration:none}
 .vr__btn:hover{filter:brightness(1.12)}
-.vr__btn b{font-weight:600}
-.vr__txt small{color:#626958;font-size:.8rem}
-.vr__chip{position:fixed;left:clamp(12px,2vw,24px);bottom:clamp(12px,2vw,24px);z-index:60;display:none;min-height:48px;padding:0 1.3rem;border:0;border-radius:99px;background:#FFF3C4;color:#4A5042;font:400 1.35rem/1 "Yellowtail",cursive;cursor:pointer;box-shadow:0 14px 28px -12px rgba(35,39,31,.5)}
+.vr .vr__n{top:574px;font:italic 500 14.5px "Cormorant Garamond",serif}
+.vr__fig{position:absolute;z-index:3;height:auto;pointer-events:none;filter:drop-shadow(0 5px 7px rgba(8,30,48,.28))}
+.vr__fig--b{left:306px;top:704px;width:70px;rotate:14deg}
+.vr__chip{position:fixed;left:clamp(12px,2vw,24px);bottom:clamp(12px,2vw,24px);z-index:60;display:none;min-height:48px;padding:0 1.3rem;border:0;border-radius:3px;background:#FBF7EF;color:#8A4C50;font:400 1.7rem/1 "Sacramento",cursive;cursor:pointer;box-shadow:0 14px 28px -12px rgba(35,39,31,.5)}
 .vr__chip.is-on{display:inline-flex;align-items:center}
-@media (max-width:759px){
-  .vr__card{grid-template-columns:minmax(0,1fr)}
-  .vr__ceu{min-height:0;height:min(290px,38dvh)}
-  .vr__script{left:18px;right:auto;top:16px;font-size:2.4rem}
-  .vr__pol{padding:5px 5px 2px}.vr__pol figcaption{font-size:.95rem}
-  .vr__pol--a{left:5%;top:auto;bottom:9%;width:58%}
-  .vr__pol--b{right:4%;bottom:5%;width:34%}
-  .vr__txt{padding:1.2rem 1.2rem 1.4rem;gap:.7rem}
-  .vr__txt h2{font-size:1.6rem}
-}
 @media (prefers-reduced-motion:reduce){.vr[open]{animation:none}}
-/* presente */
-.vr__gift{display:flex;align-items:center;gap:1.1rem;background:#F7E3DE;border:2px dashed #B4565C;border-radius:22px;padding:.8rem 1rem}
-.vr__gfoto{position:relative;flex:none;width:84px;height:84px}
-.vr__gfoto img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 50%}
-.vr__caixa{position:absolute;right:-14px;bottom:-8px;width:46px;height:46px;object-fit:contain;animation:vr-caixa 2.4s ease-in-out 3}
-@keyframes vr-caixa{0%,70%,100%{rotate:0deg}76%{rotate:-12deg}84%{rotate:10deg}92%{rotate:-6deg}}
-.vr__gift p{margin:0;display:grid;line-height:1.2}
-.vr__gift strong{font:400 2rem/1.1 "Yellowtail",cursive;color:#8A4C50}
-.vr__gift p span{font-size:.92rem;font-weight:600;color:#23271F}
-@media (max-width:759px){
-  .vr__ceu{height:min(250px,31dvh)}
-  .vr__txt>p:not(.vr__quando){display:none}
-  .vr__gfoto{width:66px;height:66px}.vr__caixa{width:36px;height:36px;right:-10px}
-  .vr__gift{padding:.6rem .8rem}.vr__gift strong{font-size:1.6rem}
-}
-@media (prefers-reduced-motion:reduce){.vr__caixa{animation:none}}
