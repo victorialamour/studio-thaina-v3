@@ -26,7 +26,7 @@
       <p class="vr__quando">Só em janeiro</p>
       <h2 id="vrT">Agendou brow ou lash? O presente é seu.</h2>
       <div class="vr__gift">
-        <span class="vr__gfoto"><img src="assets/img/servico-spa.webp" width="1200" height="1600" alt="Lábios depois do spa labial">
+        <span class="vr__gfoto"><img src="assets/img/verao/spa-labial.webp" width="870" height="580" alt="Lábios depois do spa labial">
           <svg class="vr__caixa" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="26" width="48" height="32" rx="4" fill="#B4565C"/><rect x="5" y="18" width="54" height="12" rx="4" fill="#C96B70"/><rect x="28" y="18" width="8" height="40" fill="#FFE9A8"/><path d="M32 18C24 2 8 8 18 18zM32 18C40 2 56 8 46 18z" fill="#FFE9A8"/></svg></span>
         <p><strong>você ganhou</strong><span>um spa labial (R$ 20)</span></p>
       </div>
