@@ -23,3 +23,11 @@
   e.addEventListener('touchend', () => { if (v.paused) tocar(); }, { passive: true });
   new IntersectionObserver(([i], o) => { if (i.intersectionRatio >= .55) { e.classList.add('on'); o.disconnect(); } }, { threshold: .55 }).observe(e);
 })();
+
+/* a foto do gel aparece na diagonal quando chega na tela */
+(function () {
+  const f = document.querySelector('.cx__gel');
+  if (!f || !('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  f.classList.add('pre');
+  new IntersectionObserver(([i], o) => { if (i.isIntersecting) { f.classList.replace('pre', 'on'); o.disconnect(); } }, { threshold: .35 }).observe(f);
+})();

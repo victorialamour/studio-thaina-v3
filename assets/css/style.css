@@ -1472,3 +1472,18 @@ main>.cx::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100v
 @media (min-width:981px){.cxe+.cx__g{padding-top:clamp(56px,6vw,88px)}}
 .cx .cxe__t span,.cx .cxe__t em{font-family:"Fraunces",Georgia,serif}
 @media (max-width:720px){.cxe__base{bottom:94px}}
+
+/* cursos: pincelada de gel e escolha do curso logo abaixo */
+.cx .cx__gel{margin:0;overflow:hidden;border-radius:4px;aspect-ratio:3/4;background:#DEDCDA}
+.cx__gel img{width:100%;height:100%;object-fit:cover;object-position:60% 70%}
+.cx__gel.pre img{clip-path:polygon(0 0,0 0,0 0,0 0)}
+.cx__gel.on img{animation:cx-risca 1.4s cubic-bezier(.7,0,.2,1) both}
+@keyframes cx-risca{from{clip-path:polygon(0 0,0 0,0 0,0 0)}to{clip-path:polygon(0 0,240% 0,0 240%,0 100%)}}
+.cx .cx__txt .cx__nome{margin:0;font:300 clamp(2.1rem,4vw,2.8rem)/1.05 "Fraunces",Georgia,serif!important;letter-spacing:-.02em;text-align:center;color:#23271F}
+.cx .cx__txt .cx__nome em{font-family:inherit!important;color:#9A5457}
+.cx .cx__txt .cx__tabs{margin-top:8px}
+.cx .cx__txt .cx__tabs button{flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-height:68px}
+.cx .cx__txt .cx__tabs button small{font:500 .82rem/1.3 "Plus Jakarta Sans",sans-serif}
+.cx .cx__txt .cx__acts{margin-top:18px}
+.cx .cx__txt .cx__acts+.cx__frase{margin-top:44px}
+@media (max-width:980px){.cx .cx__gel{margin:0 calc(-1 * var(--pad));aspect-ratio:auto;height:clamp(340px,56svh,520px);border-radius:0}.cx__gel+.cx__txt{padding-top:22px}}

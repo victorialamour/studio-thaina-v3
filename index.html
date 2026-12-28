@@ -40,7 +40,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=4">
+<link rel="stylesheet" href="assets/css/style.css?v=6">
 <script>
   if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.documentElement.classList.add('js-anim');
@@ -312,23 +312,24 @@
   </div>
 
   <div class="cx__g" id="cx-cursos">
-    <figure class="cx__pt"><img width="1000" height="1498" class="cx__pane" data-course="0" decoding="async" src="assets/img/curso-thaina-2.webp" alt="Thainá Cavalcanti olhando para a câmera" loading="lazy"><img width="1000" height="1498" class="cx__pane" data-course="1" hidden decoding="async" src="assets/img/curso-aperfeicoamento.webp" alt="Thainá Cavalcanti sentada, de frente" loading="lazy"></figure>
+    <figure class="cx__gel"><img width="736" height="981" decoding="async" loading="lazy" src="assets/img/curso-gel.webp" alt="Escovinha de sobrancelha passando sobre uma pincelada de gel transparente"></figure>
     <div class="cx__txt">
+      <p class="cx__nome">Nossos <em>cursos</em></p>
       <div class="cx__tabs" role="tablist" aria-label="Escolha o curso">
-        <button type="button" role="tab" aria-selected="true" data-course="0"><span>Designer de Sobrancelhas</span> <small>3 dias</small></button>
-        <button type="button" role="tab" aria-selected="false" data-course="1"><span>Aperfeiçoamento</span> <small>1 dia</small></button>
+        <button type="button" role="tab" aria-selected="true" data-course="0"><span>Designer de Sobrancelhas</span> <small>3 dias · começa do zero</small></button>
+        <button type="button" role="tab" aria-selected="false" data-course="1"><span>Aperfeiçoamento</span> <small>1 dia · individual</small></button>
       </div>
       <div class="cx__pane" data-course="0">
+        <div class="cx__acts"><a class="cx__btn" href="https://wa.me/5581992901559?text=Oi%20Thain%C3%A1%2C%20quero%20garantir%20minha%20vaga%20no%20curso%20de%20Designer%20de%20Sobrancelhas" target="_blank" rel="noopener">Quero garantir minha vaga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
         <h3 class="cx__frase">Aprenda com quem vive o design.</h3>
         <p class="cx__desc">Para quem quer começar na profissão sabendo o que está fazendo.</p>
         <p class="cx__fatos"><span>3 dias</span> <span>turmas pequenas</span> <span>presencial</span></p>
-        <div class="cx__acts"><a class="cx__btn" href="https://wa.me/5581992901559?text=Oi%20Thain%C3%A1%2C%20quero%20garantir%20minha%20vaga%20no%20curso%20de%20Designer%20de%20Sobrancelhas" target="_blank" rel="noopener">Quero garantir minha vaga <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       </div>
       <div class="cx__pane" data-course="1" hidden>
+        <div class="cx__acts"><a class="cx__btn" href="https://wa.me/5581992901559?text=Oi%20Thain%C3%A1%2C%20quero%20aperfei%C3%A7oar%20minhas%20t%C3%A9cnicas%20no%20curso%20de%20Aperfei%C3%A7oamento" target="_blank" rel="noopener">Quero aperfeiçoar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
         <h3 class="cx__frase">Para quem já atende e quer melhorar.</h3>
         <p class="cx__desc">A gente descobre onde você trava e trabalha nisso.</p>
         <p class="cx__fatos"><span>1 dia</span> <span>individual</span> <span>presencial</span></p>
-        <div class="cx__acts"><a class="cx__btn" href="https://wa.me/5581992901559?text=Oi%20Thain%C3%A1%2C%20quero%20aperfei%C3%A7oar%20minhas%20t%C3%A9cnicas%20no%20curso%20de%20Aperfei%C3%A7oamento" target="_blank" rel="noopener">Quero aperfeiçoar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
       </div>
       <blockquote class="cx__q" data-reveal>
         <p>“Eu sei, porque já estive do outro lado: com medo de começar, achando que não estava pronta. Hoje vivo da profissão que escolhi, e ensino o caminho que eu percorri.”</p>
@@ -517,7 +518,7 @@
     </div></div>
 <button type="button" class="quiz-chip" id="quizChip">Qual técnica combina comigo?</button>
 <script src="assets/js/verao.js?v=4"></script>
-<script src="assets/js/cursos.js"></script>
+<script src="assets/js/cursos.js?v=3"></script>
 <script src="assets/js/main.js"></script>
 <script defer src="assets/js/extras.js"></script>
 <script id="mrule-js">(function(){var e=document.querySelectorAll(".mrule");if(!("IntersectionObserver" in window)){e.forEach(function(x){x.classList.add("in")});return}var o=new IntersectionObserver(function(l){l.forEach(function(i){if(i.isIntersecting){i.target.classList.add("in");o.unobserve(i.target)}})},{threshold:.6});e.forEach(function(x){o.observe(x)})})()</script><script id="cx-more-js">(function(){var p=document.getElementById("conteudo");if(!p)return;var g=p.previousElementSibling;var w=document.createElement("div");w.className="cx__more";var b=document.createElement("button");b.type="button";b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","conteudo");b.innerHTML='<span>Ver conteúdo completo do curso</span><i aria-hidden="true">↓</i>';w.appendChild(b);p.parentNode.insertBefore(w,p);p.dataset.collapsed="1";function t(o){p.dataset.collapsed=o?"":"1";b.setAttribute("aria-expanded",o?"true":"false");b.firstChild.textContent=o?"Recolher conteúdo":"Ver conteúdo completo do curso"}b.addEventListener("click",function(){t(p.dataset.collapsed==="1")});document.addEventListener("click",function(e){var a=e.target.closest('a[href="#conteudo"]');if(a&&p.dataset.collapsed==="1"){t(true);}})})()</script><script id="progress-js">(function(){var b=document.createElement("div");b.className="progress";b.setAttribute("aria-hidden","true");b.innerHTML="<i></i>";document.body.appendChild(b);var i=b.firstChild,t=0;function u(){t=0;var h=document.documentElement.scrollHeight-innerHeight;i.style.scale=(h>0?Math.min(1,scrollY/h):0)+" 1"}addEventListener("scroll",function(){if(!t)t=requestAnimationFrame(u)},{passive:true});u()})()</script></body>
