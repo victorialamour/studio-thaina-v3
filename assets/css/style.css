@@ -803,7 +803,7 @@ main>.skew:has(.skew__word){--bleed:#fff;background:#fff;border-bottom:1px solid
 
 /* ===== Cursos (copiado do site 2) ===== */
 main>.cx{--cx-ink:#23271F;--cx-tx:#4F5548;--cx-mut:#5E6356;--cx-line:#E0CBBB;--cx-rose:#9A5457;--cx-bg:#F7EEE6;
-  position:relative;padding:0 var(--pad) clamp(64px,8vw,104px);background:var(--cx-bg);box-shadow:0 0 0 100vmax var(--cx-bg);clip-path:inset(0 -100vmax);color:var(--cx-tx);font-family:"Plus Jakarta Sans",system-ui,sans-serif}
+  position:relative;padding:0 var(--pad) clamp(64px,8vw,104px);background:var(--cx-bg);isolation:isolate;color:var(--cx-tx);font-family:"Plus Jakarta Sans",system-ui,sans-serif}
 .cx__bar{display:flex;align-items:center;gap:24px;padding:22px 0;border-bottom:1px solid var(--cx-line);box-shadow:0 1px 0 0 var(--cx-line)}
 .cx__brand{display:flex;align-items:center;gap:10px;color:var(--cx-ink);text-decoration:none;white-space:nowrap}
 .cx__brand svg{width:11px;height:11px;fill:var(--cx-rose)}
@@ -1409,3 +1409,12 @@ body:has(.phone.is-in) #wa{opacity:0!important;pointer-events:none!important;vis
 .endmap__btn svg{width:18px;height:18px}
 @media (max-width:759px){.endmap{grid-template-columns:minmax(0,1fr)}.endmap__arco{max-width:280px}.endmap__txt{justify-items:center;text-align:center}}
 .pill.endmap__btn{border-radius:99px}
+
+
+/* cursos no iPhone: o fundo com sombra de 100vmax falhava na seção alta e o texto escuro sumia */
+main>.cx::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;margin-left:-50vw;background:var(--cx-bg);z-index:-1}
+.cx__prog{background:var(--cx-bg)}
+.cx__list li,.cx__h3{color:var(--cx-ink)}
+.cx__lead{color:var(--cx-tx)}
+.cx__head{padding-top:clamp(40px,6vw,72px);text-align:center}
+.cx__head+.cx__g{padding-top:clamp(24px,3vw,44px)}
