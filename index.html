@@ -40,7 +40,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;1,9..144,300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=3">
+<link rel="stylesheet" href="assets/css/style.css?v=4">
 <script>
   if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     document.documentElement.classList.add('js-anim');
@@ -300,10 +300,20 @@
 </section>
 
 <div class="mrule" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c.9 6.6 4.9 10.6 12 12-7.1 1.4-11.1 5.4-12 12-.9-6.6-4.9-10.6-12-12C7.100 10.600 11.100 6.600 12 0z"/></svg></div><section class="cx" id="cursos">
-  <div class="cx__g">
+  <div class="cxe">
+    <video muted loop playsinline preload="none" poster="assets/img/curso-entrada.jpg" aria-hidden="true"></video>
+    <svg class="cxe__masc" aria-hidden="true"><defs><mask id="cxeM"><rect fill="#fff"/><g class="cxe__abre" fill="#000"></g></mask></defs><rect fill="#F7EEE6" mask="url(#cxeM)"/></svg>
+    <p class="cxe__nossos" aria-hidden="true">Nossos</p>
+    <div class="cxe__veu"></div>
+    <div class="cxe__base">
+      <h2 class="cxe__t"><span><span>Nossos</span></span> <span><span><em>cursos</em></span></span></h2>
+      <a class="cxe__btn" href="#cx-cursos">Ver os cursos ↓</a>
+    </div>
+  </div>
+
+  <div class="cx__g" id="cx-cursos">
     <figure class="cx__pt"><img width="1000" height="1498" class="cx__pane" data-course="0" decoding="async" src="assets/img/curso-thaina-2.webp" alt="Thainá Cavalcanti olhando para a câmera" loading="lazy"><img width="1000" height="1498" class="cx__pane" data-course="1" hidden decoding="async" src="assets/img/curso-aperfeicoamento.webp" alt="Thainá Cavalcanti sentada, de frente" loading="lazy"></figure>
     <div class="cx__txt">
-      <h2 class="cx__titulo">Nossos <em>cursos</em></h2>
       <div class="cx__tabs" role="tablist" aria-label="Escolha o curso">
         <button type="button" role="tab" aria-selected="true" data-course="0"><span>Designer de Sobrancelhas</span> <small>3 dias</small></button>
         <button type="button" role="tab" aria-selected="false" data-course="1"><span>Aperfeiçoamento</span> <small>1 dia</small></button>
@@ -507,6 +517,7 @@
     </div></div>
 <button type="button" class="quiz-chip" id="quizChip">Qual técnica combina comigo?</button>
 <script src="assets/js/verao.js?v=4"></script>
+<script src="assets/js/cursos.js"></script>
 <script src="assets/js/main.js"></script>
 <script defer src="assets/js/extras.js"></script>
 <script id="mrule-js">(function(){var e=document.querySelectorAll(".mrule");if(!("IntersectionObserver" in window)){e.forEach(function(x){x.classList.add("in")});return}var o=new IntersectionObserver(function(l){l.forEach(function(i){if(i.isIntersecting){i.target.classList.add("in");o.unobserve(i.target)}})},{threshold:.6});e.forEach(function(x){o.observe(x)})})()</script><script id="cx-more-js">(function(){var p=document.getElementById("conteudo");if(!p)return;var g=p.previousElementSibling;var w=document.createElement("div");w.className="cx__more";var b=document.createElement("button");b.type="button";b.setAttribute("aria-expanded","false");b.setAttribute("aria-controls","conteudo");b.innerHTML='<span>Ver conteúdo completo do curso</span><i aria-hidden="true">↓</i>';w.appendChild(b);p.parentNode.insertBefore(w,p);p.dataset.collapsed="1";function t(o){p.dataset.collapsed=o?"":"1";b.setAttribute("aria-expanded",o?"true":"false");b.firstChild.textContent=o?"Recolher conteúdo":"Ver conteúdo completo do curso"}b.addEventListener("click",function(){t(p.dataset.collapsed==="1")});document.addEventListener("click",function(e){var a=e.target.closest('a[href="#conteudo"]');if(a&&p.dataset.collapsed==="1"){t(true);}})})()</script><script id="progress-js">(function(){var b=document.createElement("div");b.className="progress";b.setAttribute("aria-hidden","true");b.innerHTML="<i></i>";document.body.appendChild(b);var i=b.firstChild,t=0;function u(){t=0;var h=document.documentElement.scrollHeight-innerHeight;i.style.scale=(h>0?Math.min(1,scrollY/h):0)+" 1"}addEventListener("scroll",function(){if(!t)t=requestAnimationFrame(u)},{passive:true});u()})()</script></body>

@@ -1419,8 +1419,6 @@ main>.cx::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100v
 
 
 /* cursos: foto grande, título e cursos em linhas (opção 2 escolhida) */
-.cx .cx__titulo{margin:0;font:300 clamp(2.9rem,5vw,4.2rem)/1 "Fraunces",Georgia,serif;font-variation-settings:"opsz" 144;letter-spacing:-.025em;color:var(--cx-ink)}
-.cx__titulo em{font-style:italic;color:var(--cx-rose)}
 .cx .cx__pt{position:relative;background:var(--cx-bg)}
 .cx .cx__pt img{scale:none;translate:none;transform:none;object-position:50% 12%}
 .cx .cx__pt img[src*="aperfeicoamento"]{object-position:50% 28%}
@@ -1442,5 +1440,35 @@ main>.cx::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100v
   .cx .cx__g{grid-template-columns:minmax(0,1fr);gap:0;padding-top:0}
   .cx .cx__pt{margin:0 calc(-1 * var(--pad));aspect-ratio:auto;height:min(118vw,520px);max-height:none;border-radius:0}
   .cx__pt::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:150px;background:linear-gradient(transparent,var(--cx-bg) 92%)}
-  .cx .cx__titulo{position:relative;z-index:1;margin-top:-1em}
 }
+
+/* entrada dos cursos */
+.cxe{position:relative;margin-inline:calc(50% - 50vw);height:min(100svh,860px);min-height:520px;overflow:hidden;background:#141009;isolation:isolate}
+.cxe video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;scale:1.16;transform-origin:15% 85%}
+.cxe__masc{position:absolute;inset:0;width:100%;height:100%}
+.cxe__abre text{font-family:"Plus Jakarta Sans",sans-serif;font-weight:700;text-anchor:middle}
+.cxe__abre{transform-box:view-box}
+.cxe .cxe__nossos{position:absolute;width:100%;margin:0;text-align:center;font:italic 300 3.4rem/1 "Fraunces",Georgia,serif;color:#9A5457}
+.cxe__veu{position:absolute;inset:0;background:linear-gradient(rgba(20,16,12,.05) 35%,rgba(20,16,12,.82))}
+.cxe__base{position:absolute;left:var(--pad);right:var(--pad);bottom:clamp(28px,6vh,64px);color:#fff}
+.cxe .cxe__t{margin:0;font:300 clamp(4rem,9vw,7.5rem)/1 "Fraunces",Georgia,serif;font-variation-settings:"opsz" 144;letter-spacing:-.03em;color:#fff}
+.cxe__t>span{display:block;overflow:hidden;padding:0 6px .12em 0}
+.cxe__t>span>span{display:block}
+.cxe__t em{font-style:italic;color:#F0C3B6}
+.cxe__btn{display:flex;align-items:center;justify-content:center;max-width:420px;height:54px;margin-top:20px;border-radius:4px;background:#F7EEE6;color:#23271F;font-weight:600;text-decoration:none}
+.cxe:not(.on) .cxe__veu,.cxe:not(.on) .cxe__base{visibility:hidden}
+.cxe.on .cxe__abre{animation:cxe-abre 1.5s .7s cubic-bezier(.7,0,.25,1) both}
+.cxe.on .cxe__nossos{animation:cxe-some .6s .7s both}
+.cxe.on .cxe__masc>rect{animation:cxe-some .6s 2s both}
+.cxe.on .cxe__veu{animation:cxe-surge .9s 2s both}
+.cxe.on .cxe__t>span>span{animation:cxe-sobe .9s 2.2s cubic-bezier(.16,1,.3,1) both}
+.cxe.on .cxe__t>span+span>span{animation-delay:2.4s}
+.cxe.on .cxe__btn{animation:cxe-sobe .8s 2.8s cubic-bezier(.16,1,.3,1) both}
+@keyframes cxe-abre{to{transform:scale(18)}}
+@keyframes cxe-some{to{opacity:0;visibility:hidden}}
+@keyframes cxe-surge{from{opacity:0}}
+@keyframes cxe-sobe{from{translate:0 105%;opacity:0}}
+.cxe+.cx__g{scroll-margin-top:0}
+@media (min-width:981px){.cxe+.cx__g{padding-top:clamp(56px,6vw,88px)}}
+.cx .cxe__t span,.cx .cxe__t em{font-family:"Fraunces",Georgia,serif}
+@media (max-width:720px){.cxe__base{bottom:94px}}
